@@ -1,0 +1,189 @@
+[
+  {
+    "key": "Arrow",
+    "label": "Normal Select",
+    "file": "normal",
+    "svg": "normal.svg",
+    "animated": false,
+    "hotspot": [
+      16,
+      16
+    ]
+  },
+  {
+    "key": "Help",
+    "label": "Help Select",
+    "file": "help",
+    "svg": "help.svg",
+    "animated": false,
+    "hotspot": [
+      16,
+      16
+    ]
+  },
+  {
+    "key": "AppStarting",
+    "label": "Working in Background",
+    "file": "working",
+    "svg": "working.svg",
+    "animated": true,
+    "hotspot": [
+      16,
+      16
+    ]
+  },
+  {
+    "key": "Wait",
+    "label": "Busy",
+    "file": "busy",
+    "svg": "busy.svg",
+    "animated": true,
+    "hotspot": [
+      16,
+      16
+    ]
+  },
+  {
+    "key": "Crosshair",
+    "label": "Precision Select",
+    "file": "precision",
+    "svg": "precision.svg",
+    "animated": false,
+    "hotspot": [
+      16,
+      16
+    ]
+  },
+  {
+    "key": "IBeam",
+    "label": "Text Select",
+    "file": "text",
+    "svg": "text.svg",
+    "animated": false,
+    "hotspot": [
+      16,
+      16
+    ]
+  },
+  {
+    "key": "NWPen",
+    "label": "Handwriting",
+    "file": "handwriting",
+    "svg": "handwriting.svg",
+    "animated": false,
+    "hotspot": [
+      16,
+      16
+    ]
+  },
+  {
+    "key": "No",
+    "label": "Unavailable",
+    "file": "unavailable",
+    "svg": "unavailable.svg",
+    "animated": false,
+    "hotspot": [
+      16,
+      16
+    ]
+  },
+  {
+    "key": "SizeNS",
+    "label": "Vertical Resize",
+    "file": "resize-ns",
+    "svg": "resize-ns.svg",
+    "animated": false,
+    "hotspot": [
+      16,
+      16
+    ]
+  },
+  {
+    "key": "SizeWE",
+    "label": "Horizontal Resize",
+    "file": "resize-we",
+    "svg": "resize-we.svg",
+    "animated": false,
+    "hotspot": [
+      16,
+      16
+    ]
+  },
+  {
+    "key": "SizeNWSE",
+    "label": "Diagonal Resize 1",
+    "file": "resize-nwse",
+    "svg": "resize-nwse.svg",
+    "animated": false,
+    "hotspot": [
+      16,
+      16
+    ]
+  },
+  {
+    "key": "SizeNESW",
+    "label": "Diagonal Resize 2",
+    "file": "resize-nesw",
+    "svg": "resize-nesw.svg",
+    "animated": false,
+    "hotspot": [
+      16,
+      16
+    ]
+  },
+  {
+    "key": "SizeAll",
+    "label": "Move",
+    "file": "move",
+    "svg": "move.svg",
+    "animated": false,
+    "hotspot": [
+      16,
+      16
+    ]
+  },
+  {
+    "key": "UpArrow",
+    "label": "Alternate Select",
+    "file": "alternate",
+    "svg": "alternate.svg",
+    "animated": false,
+    "hotspot": [
+      16,
+      16
+    ]
+  },
+  {
+    "key": "Hand",
+    "label": "Link Select",
+    "file": "link",
+    "svg": "link.svg",
+    "animated": false,
+    "hotspot": [
+      16,
+      16
+    ]
+  },
+  {
+    "key": "Pin",
+    "label": "Location Select",
+    "file": "location",
+    "svg": "location.svg",
+    "animated": false,
+    "hotspot": [
+      16,
+      16
+    ]
+  },
+  {
+    "key": "Person",
+    "label": "Person Select",
+    "file": "person",
+    "svg": "person.svg",
+    "animated": false,
+    "hotspot": [
+      16,
+      16
+    ]
+  }
+]

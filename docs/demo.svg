@@ -1,0 +1,629 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1056" height="768" viewBox="0 0 1056 768" font-family="Segoe UI, system-ui, -apple-system, sans-serif" font-size="12" text-anchor="middle">
+<title>Ink cursor pack</title>
+<rect x="0" y="0" width="1056" height="384" fill="#F1EFE8"/>
+<svg x="76" y="32" width="64" height="64" viewBox="0 0 32 32" overflow="visible"><defs>
+    <radialGradient id="light-normal-relief" cx="40%" cy="32%" r="75%">
+      <stop offset="0" stop-color="#4A4A47"/>
+      <stop offset="0.6" stop-color="#2C2C2A"/>
+      <stop offset="1" stop-color="#1A1A19"/>
+    </radialGradient>
+    <filter id="light-normal-ombre" x="-50%" y="-50%" width="200%" height="200%">
+      <feDropShadow dx="0" dy="1" stdDeviation="1.3" flood-color="#000000" flood-opacity="0.35"/>
+    </filter>
+  </defs>
+  <g filter="url(#light-normal-ombre)">
+    <circle cx="16" cy="16" r="8" fill="#FFFFFF" fill-opacity="0.95"/>
+    <circle cx="16" cy="16" r="7" fill="url(#light-normal-relief)"/>
+  </g></svg>
+<text x="108" y="120" fill="#5F5E5A">Normal Select</text>
+<svg x="244" y="32" width="64" height="64" viewBox="0 0 32 32" overflow="visible"><defs>
+    <radialGradient id="light-help-relief" cx="40%" cy="32%" r="75%">
+      <stop offset="0" stop-color="#4A4A47"/>
+      <stop offset="0.6" stop-color="#2C2C2A"/>
+      <stop offset="1" stop-color="#1A1A19"/>
+    </radialGradient>
+    <filter id="light-help-ombre" x="-50%" y="-50%" width="200%" height="200%">
+      <feDropShadow dx="0" dy="1" stdDeviation="1.3" flood-color="#000000" flood-opacity="0.35"/>
+    </filter>
+  </defs>
+  <g filter="url(#light-help-ombre)">
+    <circle cx="16" cy="16" r="7" fill="#FFFFFF" fill-opacity="0.95"/>
+    <circle cx="16" cy="16" r="6" fill="url(#light-help-relief)"/>
+    <path d="M20.6 7.4 C20.6 5.6 25.2 5.4 25.2 7.6 C25.2 9.2 22.9 9.3 22.9 11" fill="none" stroke="#FFFFFF" stroke-opacity="0.95" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M20.6 7.4 C20.6 5.6 25.2 5.4 25.2 7.6 C25.2 9.2 22.9 9.3 22.9 11" fill="none" stroke="#2C2C2A" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="22.9" cy="13.6" r="1.6" fill="#FFFFFF"/>
+    <circle cx="22.9" cy="13.6" r="0.95" fill="#2C2C2A"/>
+  </g></svg>
+<text x="276" y="120" fill="#5F5E5A">Help Select</text>
+<svg x="412" y="32" width="64" height="64" viewBox="0 0 32 32" overflow="visible"><defs>
+    <radialGradient id="light-working-relief" cx="40%" cy="32%" r="75%">
+      <stop offset="0" stop-color="#4A4A47"/>
+      <stop offset="0.6" stop-color="#2C2C2A"/>
+      <stop offset="1" stop-color="#1A1A19"/>
+    </radialGradient>
+    <filter id="light-working-ombre" x="-50%" y="-50%" width="200%" height="200%">
+      <feDropShadow dx="0" dy="1" stdDeviation="1.3" flood-color="#000000" flood-opacity="0.35"/>
+    </filter>
+  </defs>
+  <g filter="url(#light-working-ombre)">
+    <circle cx="16" cy="16" r="6" fill="#FFFFFF" fill-opacity="0.95"/>
+    <circle cx="16" cy="16" r="5" fill="url(#light-working-relief)"/>
+    <g id="light-working-spin"><animateTransform attributeName="transform" type="rotate" from="0 16 16" to="360 16 16" dur="1.2s" repeatCount="indefinite"/>
+      <circle cx="16" cy="7.2" r="2.3" fill="#FFFFFF" fill-opacity="0.95"/>
+      <circle cx="16" cy="7.2" r="1.5" fill="url(#light-working-relief)"/>
+    </g>
+  </g></svg>
+<text x="444" y="120" fill="#5F5E5A">Working in Background</text>
+<svg x="580" y="32" width="64" height="64" viewBox="0 0 32 32" overflow="visible"><defs>
+    <radialGradient id="light-busy-relief" cx="40%" cy="32%" r="75%">
+      <stop offset="0" stop-color="#4A4A47"/>
+      <stop offset="0.6" stop-color="#2C2C2A"/>
+      <stop offset="1" stop-color="#1A1A19"/>
+    </radialGradient>
+    <filter id="light-busy-ombre" x="-50%" y="-50%" width="200%" height="200%">
+      <feDropShadow dx="0" dy="1" stdDeviation="1.3" flood-color="#000000" flood-opacity="0.35"/>
+    </filter>
+  </defs>
+  <g filter="url(#light-busy-ombre)">
+    <circle cx="16" cy="16" r="8.5" fill="none" stroke="#FFFFFF" stroke-opacity="0.95" stroke-width="4"/>
+    <circle cx="16" cy="16" r="8.5" fill="none" stroke="#2C2C2A" stroke-opacity="0.25" stroke-width="2.2"/>
+    <g id="light-busy-spin"><animateTransform attributeName="transform" type="rotate" from="0 16 16" to="360 16 16" dur="1.2s" repeatCount="indefinite"/>
+      <path d="M16 7.5 A8.5 8.5 0 0 1 24.5 16" fill="none" stroke="#2C2C2A" stroke-width="2.2" stroke-linecap="round"/>
+    </g>
+    <circle cx="16" cy="16" r="3.5" fill="#FFFFFF" fill-opacity="0.95"/>
+    <circle cx="16" cy="16" r="2.5" fill="url(#light-busy-relief)"/>
+  </g></svg>
+<text x="612" y="120" fill="#5F5E5A">Busy</text>
+<svg x="748" y="32" width="64" height="64" viewBox="0 0 32 32" overflow="visible"><defs>
+    <radialGradient id="light-precision-relief" cx="40%" cy="32%" r="75%">
+      <stop offset="0" stop-color="#4A4A47"/>
+      <stop offset="0.6" stop-color="#2C2C2A"/>
+      <stop offset="1" stop-color="#1A1A19"/>
+    </radialGradient>
+    <filter id="light-precision-ombre" x="-50%" y="-50%" width="200%" height="200%">
+      <feDropShadow dx="0" dy="1" stdDeviation="1.3" flood-color="#000000" flood-opacity="0.35"/>
+    </filter>
+  </defs>
+  <g filter="url(#light-precision-ombre)">
+    <circle cx="16" cy="16" r="3.2" fill="#FFFFFF" fill-opacity="0.95"/>
+    <circle cx="16" cy="16" r="2.2" fill="url(#light-precision-relief)"/>
+    <path d="M16 6.5 V10.5 M16 21.5 V25.5 M6.5 16 H10.5 M21.5 16 H25.5" fill="none" stroke="#FFFFFF" stroke-opacity="0.95" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M16 6.5 V10.5 M16 21.5 V25.5 M6.5 16 H10.5 M21.5 16 H25.5" fill="none" stroke="#2C2C2A" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+  </g></svg>
+<text x="780" y="120" fill="#5F5E5A">Precision Select</text>
+<svg x="916" y="32" width="64" height="64" viewBox="0 0 32 32" overflow="visible"><defs>
+    <radialGradient id="light-text-relief" cx="40%" cy="32%" r="75%">
+      <stop offset="0" stop-color="#4A4A47"/>
+      <stop offset="0.6" stop-color="#2C2C2A"/>
+      <stop offset="1" stop-color="#1A1A19"/>
+    </radialGradient>
+    <filter id="light-text-ombre" x="-50%" y="-50%" width="200%" height="200%">
+      <feDropShadow dx="0" dy="1" stdDeviation="1.3" flood-color="#000000" flood-opacity="0.35"/>
+    </filter>
+  </defs>
+  <g filter="url(#light-text-ombre)">
+    <rect x="13.4" y="5.4" width="5.2" height="21.2" rx="2.6" fill="#FFFFFF" fill-opacity="0.95"/>
+    <rect x="14.4" y="6.4" width="3.2" height="19.2" rx="1.6" fill="url(#light-text-relief)"/>
+  </g></svg>
+<text x="948" y="120" fill="#5F5E5A">Text Select</text>
+<svg x="76" y="144" width="64" height="64" viewBox="0 0 32 32" overflow="visible"><defs>
+    <radialGradient id="light-handwriting-relief" cx="40%" cy="32%" r="75%">
+      <stop offset="0" stop-color="#4A4A47"/>
+      <stop offset="0.6" stop-color="#2C2C2A"/>
+      <stop offset="1" stop-color="#1A1A19"/>
+    </radialGradient>
+    <filter id="light-handwriting-ombre" x="-50%" y="-50%" width="200%" height="200%">
+      <feDropShadow dx="0" dy="1" stdDeviation="1.3" flood-color="#000000" flood-opacity="0.35"/>
+    </filter>
+  </defs>
+  <g filter="url(#light-handwriting-ombre)">
+    <circle cx="16" cy="16" r="6.5" fill="#FFFFFF" fill-opacity="0.95"/>
+    <circle cx="16" cy="16" r="5.5" fill="url(#light-handwriting-relief)"/>
+    <path d="M20.6 13.6 L19.8 15.8 L22 15 L26.4 10.6 L25 9.2 Z" fill="#2C2C2A" stroke="#FFFFFF" stroke-opacity="0.95" stroke-width="1.6" stroke-linejoin="round" paint-order="stroke"/>
+  </g></svg>
+<text x="108" y="232" fill="#5F5E5A">Handwriting</text>
+<svg x="244" y="144" width="64" height="64" viewBox="0 0 32 32" overflow="visible"><defs>
+    <radialGradient id="light-unavailable-relief" cx="40%" cy="32%" r="75%">
+      <stop offset="0" stop-color="#4A4A47"/>
+      <stop offset="0.6" stop-color="#2C2C2A"/>
+      <stop offset="1" stop-color="#1A1A19"/>
+    </radialGradient>
+    <filter id="light-unavailable-ombre" x="-50%" y="-50%" width="200%" height="200%">
+      <feDropShadow dx="0" dy="1" stdDeviation="1.3" flood-color="#000000" flood-opacity="0.35"/>
+    </filter>
+  </defs>
+  <g filter="url(#light-unavailable-ombre)">
+    <circle cx="16" cy="16" r="8" fill="#FFFFFF" fill-opacity="0.95"/>
+    <circle cx="16" cy="16" r="7" fill="url(#light-unavailable-relief)"/>
+    <path d="M11.8 20.2 L20.2 11.8" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round"/>
+  </g></svg>
+<text x="276" y="232" fill="#5F5E5A">Unavailable</text>
+<svg x="412" y="144" width="64" height="64" viewBox="0 0 32 32" overflow="visible"><defs>
+    <radialGradient id="light-resize-ns-relief" cx="40%" cy="32%" r="75%">
+      <stop offset="0" stop-color="#4A4A47"/>
+      <stop offset="0.6" stop-color="#2C2C2A"/>
+      <stop offset="1" stop-color="#1A1A19"/>
+    </radialGradient>
+    <filter id="light-resize-ns-ombre" x="-50%" y="-50%" width="200%" height="200%">
+      <feDropShadow dx="0" dy="1" stdDeviation="1.3" flood-color="#000000" flood-opacity="0.35"/>
+    </filter>
+  </defs>
+  <g filter="url(#light-resize-ns-ombre)">
+    <circle cx="16" cy="16" r="5" fill="#FFFFFF" fill-opacity="0.95"/>
+    <circle cx="16" cy="16" r="4" fill="url(#light-resize-ns-relief)"/>
+    <path d="M12.8 9.8 L16 6.6 L19.2 9.8" fill="none" stroke="#FFFFFF" stroke-opacity="0.95" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M12.8 9.8 L16 6.6 L19.2 9.8" fill="none" stroke="#2C2C2A" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M12.8 22.2 L16 25.4 L19.2 22.2" fill="none" stroke="#FFFFFF" stroke-opacity="0.95" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M12.8 22.2 L16 25.4 L19.2 22.2" fill="none" stroke="#2C2C2A" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+  </g></svg>
+<text x="444" y="232" fill="#5F5E5A">Vertical Resize</text>
+<svg x="580" y="144" width="64" height="64" viewBox="0 0 32 32" overflow="visible"><defs>
+    <radialGradient id="light-resize-we-relief" cx="40%" cy="32%" r="75%">
+      <stop offset="0" stop-color="#4A4A47"/>
+      <stop offset="0.6" stop-color="#2C2C2A"/>
+      <stop offset="1" stop-color="#1A1A19"/>
+    </radialGradient>
+    <filter id="light-resize-we-ombre" x="-50%" y="-50%" width="200%" height="200%">
+      <feDropShadow dx="0" dy="1" stdDeviation="1.3" flood-color="#000000" flood-opacity="0.35"/>
+    </filter>
+  </defs>
+  <g filter="url(#light-resize-we-ombre)">
+    <circle cx="16" cy="16" r="5" fill="#FFFFFF" fill-opacity="0.95"/>
+    <circle cx="16" cy="16" r="4" fill="url(#light-resize-we-relief)"/>
+    <g transform="rotate(90 16 16)">
+    <path d="M12.8 9.8 L16 6.6 L19.2 9.8" fill="none" stroke="#FFFFFF" stroke-opacity="0.95" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M12.8 9.8 L16 6.6 L19.2 9.8" fill="none" stroke="#2C2C2A" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M12.8 22.2 L16 25.4 L19.2 22.2" fill="none" stroke="#FFFFFF" stroke-opacity="0.95" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M12.8 22.2 L16 25.4 L19.2 22.2" fill="none" stroke="#2C2C2A" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  </g></svg>
+<text x="612" y="232" fill="#5F5E5A">Horizontal Resize</text>
+<svg x="748" y="144" width="64" height="64" viewBox="0 0 32 32" overflow="visible"><defs>
+    <radialGradient id="light-resize-nwse-relief" cx="40%" cy="32%" r="75%">
+      <stop offset="0" stop-color="#4A4A47"/>
+      <stop offset="0.6" stop-color="#2C2C2A"/>
+      <stop offset="1" stop-color="#1A1A19"/>
+    </radialGradient>
+    <filter id="light-resize-nwse-ombre" x="-50%" y="-50%" width="200%" height="200%">
+      <feDropShadow dx="0" dy="1" stdDeviation="1.3" flood-color="#000000" flood-opacity="0.35"/>
+    </filter>
+  </defs>
+  <g filter="url(#light-resize-nwse-ombre)">
+    <circle cx="16" cy="16" r="5" fill="#FFFFFF" fill-opacity="0.95"/>
+    <circle cx="16" cy="16" r="4" fill="url(#light-resize-nwse-relief)"/>
+    <g transform="rotate(-45 16 16)">
+    <path d="M12.8 9.8 L16 6.6 L19.2 9.8" fill="none" stroke="#FFFFFF" stroke-opacity="0.95" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M12.8 9.8 L16 6.6 L19.2 9.8" fill="none" stroke="#2C2C2A" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M12.8 22.2 L16 25.4 L19.2 22.2" fill="none" stroke="#FFFFFF" stroke-opacity="0.95" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M12.8 22.2 L16 25.4 L19.2 22.2" fill="none" stroke="#2C2C2A" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  </g></svg>
+<text x="780" y="232" fill="#5F5E5A">Diagonal Resize 1</text>
+<svg x="916" y="144" width="64" height="64" viewBox="0 0 32 32" overflow="visible"><defs>
+    <radialGradient id="light-resize-nesw-relief" cx="40%" cy="32%" r="75%">
+      <stop offset="0" stop-color="#4A4A47"/>
+      <stop offset="0.6" stop-color="#2C2C2A"/>
+      <stop offset="1" stop-color="#1A1A19"/>
+    </radialGradient>
+    <filter id="light-resize-nesw-ombre" x="-50%" y="-50%" width="200%" height="200%">
+      <feDropShadow dx="0" dy="1" stdDeviation="1.3" flood-color="#000000" flood-opacity="0.35"/>
+    </filter>
+  </defs>
+  <g filter="url(#light-resize-nesw-ombre)">
+    <circle cx="16" cy="16" r="5" fill="#FFFFFF" fill-opacity="0.95"/>
+    <circle cx="16" cy="16" r="4" fill="url(#light-resize-nesw-relief)"/>
+    <g transform="rotate(45 16 16)">
+    <path d="M12.8 9.8 L16 6.6 L19.2 9.8" fill="none" stroke="#FFFFFF" stroke-opacity="0.95" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M12.8 9.8 L16 6.6 L19.2 9.8" fill="none" stroke="#2C2C2A" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M12.8 22.2 L16 25.4 L19.2 22.2" fill="none" stroke="#FFFFFF" stroke-opacity="0.95" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M12.8 22.2 L16 25.4 L19.2 22.2" fill="none" stroke="#2C2C2A" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  </g></svg>
+<text x="948" y="232" fill="#5F5E5A">Diagonal Resize 2</text>
+<svg x="76" y="256" width="64" height="64" viewBox="0 0 32 32" overflow="visible"><defs>
+    <radialGradient id="light-move-relief" cx="40%" cy="32%" r="75%">
+      <stop offset="0" stop-color="#4A4A47"/>
+      <stop offset="0.6" stop-color="#2C2C2A"/>
+      <stop offset="1" stop-color="#1A1A19"/>
+    </radialGradient>
+    <filter id="light-move-ombre" x="-50%" y="-50%" width="200%" height="200%">
+      <feDropShadow dx="0" dy="1" stdDeviation="1.3" flood-color="#000000" flood-opacity="0.35"/>
+    </filter>
+  </defs>
+  <g filter="url(#light-move-ombre)">
+    <circle cx="16" cy="16" r="4.5" fill="#FFFFFF" fill-opacity="0.95"/>
+    <circle cx="16" cy="16" r="3.5" fill="url(#light-move-relief)"/>
+    <path d="M12.8 9.8 L16 6.6 L19.2 9.8" fill="none" stroke="#FFFFFF" stroke-opacity="0.95" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M12.8 9.8 L16 6.6 L19.2 9.8" fill="none" stroke="#2C2C2A" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M12.8 22.2 L16 25.4 L19.2 22.2" fill="none" stroke="#FFFFFF" stroke-opacity="0.95" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M12.8 22.2 L16 25.4 L19.2 22.2" fill="none" stroke="#2C2C2A" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    <g transform="rotate(90 16 16)">
+    <path d="M12.8 9.8 L16 6.6 L19.2 9.8" fill="none" stroke="#FFFFFF" stroke-opacity="0.95" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M12.8 9.8 L16 6.6 L19.2 9.8" fill="none" stroke="#2C2C2A" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M12.8 22.2 L16 25.4 L19.2 22.2" fill="none" stroke="#FFFFFF" stroke-opacity="0.95" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M12.8 22.2 L16 25.4 L19.2 22.2" fill="none" stroke="#2C2C2A" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  </g></svg>
+<text x="108" y="344" fill="#5F5E5A">Move</text>
+<svg x="244" y="256" width="64" height="64" viewBox="0 0 32 32" overflow="visible"><defs>
+    <radialGradient id="light-alternate-relief" cx="40%" cy="32%" r="75%">
+      <stop offset="0" stop-color="#4A4A47"/>
+      <stop offset="0.6" stop-color="#2C2C2A"/>
+      <stop offset="1" stop-color="#1A1A19"/>
+    </radialGradient>
+    <filter id="light-alternate-ombre" x="-50%" y="-50%" width="200%" height="200%">
+      <feDropShadow dx="0" dy="1" stdDeviation="1.3" flood-color="#000000" flood-opacity="0.35"/>
+    </filter>
+  </defs>
+  <g filter="url(#light-alternate-ombre)">
+    <circle cx="16" cy="16" r="6" fill="#FFFFFF" fill-opacity="0.95"/>
+    <circle cx="16" cy="16" r="5" fill="url(#light-alternate-relief)"/>
+    <path d="M12.5 9 L16 5.5 L19.5 9" fill="none" stroke="#FFFFFF" stroke-opacity="0.95" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M12.5 9 L16 5.5 L19.5 9" fill="none" stroke="#2C2C2A" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+  </g></svg>
+<text x="276" y="344" fill="#5F5E5A">Alternate Select</text>
+<svg x="412" y="256" width="64" height="64" viewBox="0 0 32 32" overflow="visible"><defs>
+    <radialGradient id="light-link-relief" cx="40%" cy="32%" r="75%">
+      <stop offset="0" stop-color="#4A4A47"/>
+      <stop offset="0.6" stop-color="#2C2C2A"/>
+      <stop offset="1" stop-color="#1A1A19"/>
+    </radialGradient>
+    <filter id="light-link-ombre" x="-50%" y="-50%" width="200%" height="200%">
+      <feDropShadow dx="0" dy="1" stdDeviation="1.3" flood-color="#000000" flood-opacity="0.35"/>
+    </filter>
+  </defs>
+  <g filter="url(#light-link-ombre)">
+    <circle cx="16" cy="16" r="7" fill="#FFFFFF" fill-opacity="0.95"/>
+    <circle cx="16" cy="16" r="6" fill="url(#light-link-relief)"/>
+    <circle cx="16" cy="16" r="9.4" fill="none" stroke="#FFFFFF" stroke-opacity="0.95" stroke-width="2.8"/>
+    <circle cx="16" cy="16" r="9.4" fill="none" stroke="#2C2C2A" stroke-width="1.2"/>
+  </g></svg>
+<text x="444" y="344" fill="#5F5E5A">Link Select</text>
+<svg x="580" y="256" width="64" height="64" viewBox="0 0 32 32" overflow="visible"><defs>
+    <radialGradient id="light-location-relief" cx="40%" cy="32%" r="75%">
+      <stop offset="0" stop-color="#4A4A47"/>
+      <stop offset="0.6" stop-color="#2C2C2A"/>
+      <stop offset="1" stop-color="#1A1A19"/>
+    </radialGradient>
+    <filter id="light-location-ombre" x="-50%" y="-50%" width="200%" height="200%">
+      <feDropShadow dx="0" dy="1" stdDeviation="1.3" flood-color="#000000" flood-opacity="0.35"/>
+    </filter>
+  </defs>
+  <g filter="url(#light-location-ombre)">
+    <circle cx="16" cy="16" r="7" fill="#FFFFFF" fill-opacity="0.95"/>
+    <circle cx="16" cy="16" r="6" fill="url(#light-location-relief)"/>
+    <path d="M23 13.4 C21 11.2 20 9.8 20 8.2 A3 3 0 0 1 26 8.2 C26 9.8 25 11.2 23 13.4 Z" fill="#2C2C2A" stroke="#FFFFFF" stroke-opacity="0.95" stroke-width="1.6" stroke-linejoin="round" paint-order="stroke"/>
+    <circle cx="23" cy="8.2" r="1" fill="#FFFFFF"/>
+  </g></svg>
+<text x="612" y="344" fill="#5F5E5A">Location Select</text>
+<svg x="748" y="256" width="64" height="64" viewBox="0 0 32 32" overflow="visible"><defs>
+    <radialGradient id="light-person-relief" cx="40%" cy="32%" r="75%">
+      <stop offset="0" stop-color="#4A4A47"/>
+      <stop offset="0.6" stop-color="#2C2C2A"/>
+      <stop offset="1" stop-color="#1A1A19"/>
+    </radialGradient>
+    <filter id="light-person-ombre" x="-50%" y="-50%" width="200%" height="200%">
+      <feDropShadow dx="0" dy="1" stdDeviation="1.3" flood-color="#000000" flood-opacity="0.35"/>
+    </filter>
+  </defs>
+  <g filter="url(#light-person-ombre)">
+    <circle cx="16" cy="16" r="7" fill="#FFFFFF" fill-opacity="0.95"/>
+    <circle cx="16" cy="16" r="6" fill="url(#light-person-relief)"/>
+    <path d="M23 9.2 A1.9 1.9 0 1 0 23 5.4 A1.9 1.9 0 1 0 23 9.2 Z" fill="#2C2C2A" stroke="#FFFFFF" stroke-opacity="0.95" stroke-width="1.6" stroke-linejoin="round" paint-order="stroke"/>
+    <path d="M19.6 13.4 C19.6 9.6 26.4 9.6 26.4 13.4 Z" fill="#2C2C2A" stroke="#FFFFFF" stroke-opacity="0.95" stroke-width="1.6" stroke-linejoin="round" paint-order="stroke"/>
+  </g></svg>
+<text x="780" y="344" fill="#5F5E5A">Person Select</text>
+<rect x="0" y="384" width="1056" height="384" fill="#1A1A19"/>
+<svg x="76" y="416" width="64" height="64" viewBox="0 0 32 32" overflow="visible"><defs>
+    <radialGradient id="dark-normal-relief" cx="40%" cy="32%" r="75%">
+      <stop offset="0" stop-color="#4A4A47"/>
+      <stop offset="0.6" stop-color="#2C2C2A"/>
+      <stop offset="1" stop-color="#1A1A19"/>
+    </radialGradient>
+    <filter id="dark-normal-ombre" x="-50%" y="-50%" width="200%" height="200%">
+      <feDropShadow dx="0" dy="1" stdDeviation="1.3" flood-color="#000000" flood-opacity="0.35"/>
+    </filter>
+  </defs>
+  <g filter="url(#dark-normal-ombre)">
+    <circle cx="16" cy="16" r="8" fill="#FFFFFF" fill-opacity="0.95"/>
+    <circle cx="16" cy="16" r="7" fill="url(#dark-normal-relief)"/>
+  </g></svg>
+<text x="108" y="504" fill="#B4B2A9">Normal Select</text>
+<svg x="244" y="416" width="64" height="64" viewBox="0 0 32 32" overflow="visible"><defs>
+    <radialGradient id="dark-help-relief" cx="40%" cy="32%" r="75%">
+      <stop offset="0" stop-color="#4A4A47"/>
+      <stop offset="0.6" stop-color="#2C2C2A"/>
+      <stop offset="1" stop-color="#1A1A19"/>
+    </radialGradient>
+    <filter id="dark-help-ombre" x="-50%" y="-50%" width="200%" height="200%">
+      <feDropShadow dx="0" dy="1" stdDeviation="1.3" flood-color="#000000" flood-opacity="0.35"/>
+    </filter>
+  </defs>
+  <g filter="url(#dark-help-ombre)">
+    <circle cx="16" cy="16" r="7" fill="#FFFFFF" fill-opacity="0.95"/>
+    <circle cx="16" cy="16" r="6" fill="url(#dark-help-relief)"/>
+    <path d="M20.6 7.4 C20.6 5.6 25.2 5.4 25.2 7.6 C25.2 9.2 22.9 9.3 22.9 11" fill="none" stroke="#FFFFFF" stroke-opacity="0.95" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M20.6 7.4 C20.6 5.6 25.2 5.4 25.2 7.6 C25.2 9.2 22.9 9.3 22.9 11" fill="none" stroke="#2C2C2A" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="22.9" cy="13.6" r="1.6" fill="#FFFFFF"/>
+    <circle cx="22.9" cy="13.6" r="0.95" fill="#2C2C2A"/>
+  </g></svg>
+<text x="276" y="504" fill="#B4B2A9">Help Select</text>
+<svg x="412" y="416" width="64" height="64" viewBox="0 0 32 32" overflow="visible"><defs>
+    <radialGradient id="dark-working-relief" cx="40%" cy="32%" r="75%">
+      <stop offset="0" stop-color="#4A4A47"/>
+      <stop offset="0.6" stop-color="#2C2C2A"/>
+      <stop offset="1" stop-color="#1A1A19"/>
+    </radialGradient>
+    <filter id="dark-working-ombre" x="-50%" y="-50%" width="200%" height="200%">
+      <feDropShadow dx="0" dy="1" stdDeviation="1.3" flood-color="#000000" flood-opacity="0.35"/>
+    </filter>
+  </defs>
+  <g filter="url(#dark-working-ombre)">
+    <circle cx="16" cy="16" r="6" fill="#FFFFFF" fill-opacity="0.95"/>
+    <circle cx="16" cy="16" r="5" fill="url(#dark-working-relief)"/>
+    <g id="dark-working-spin"><animateTransform attributeName="transform" type="rotate" from="0 16 16" to="360 16 16" dur="1.2s" repeatCount="indefinite"/>
+      <circle cx="16" cy="7.2" r="2.3" fill="#FFFFFF" fill-opacity="0.95"/>
+      <circle cx="16" cy="7.2" r="1.5" fill="url(#dark-working-relief)"/>
+    </g>
+  </g></svg>
+<text x="444" y="504" fill="#B4B2A9">Working in Background</text>
+<svg x="580" y="416" width="64" height="64" viewBox="0 0 32 32" overflow="visible"><defs>
+    <radialGradient id="dark-busy-relief" cx="40%" cy="32%" r="75%">
+      <stop offset="0" stop-color="#4A4A47"/>
+      <stop offset="0.6" stop-color="#2C2C2A"/>
+      <stop offset="1" stop-color="#1A1A19"/>
+    </radialGradient>
+    <filter id="dark-busy-ombre" x="-50%" y="-50%" width="200%" height="200%">
+      <feDropShadow dx="0" dy="1" stdDeviation="1.3" flood-color="#000000" flood-opacity="0.35"/>
+    </filter>
+  </defs>
+  <g filter="url(#dark-busy-ombre)">
+    <circle cx="16" cy="16" r="8.5" fill="none" stroke="#FFFFFF" stroke-opacity="0.95" stroke-width="4"/>
+    <circle cx="16" cy="16" r="8.5" fill="none" stroke="#2C2C2A" stroke-opacity="0.25" stroke-width="2.2"/>
+    <g id="dark-busy-spin"><animateTransform attributeName="transform" type="rotate" from="0 16 16" to="360 16 16" dur="1.2s" repeatCount="indefinite"/>
+      <path d="M16 7.5 A8.5 8.5 0 0 1 24.5 16" fill="none" stroke="#2C2C2A" stroke-width="2.2" stroke-linecap="round"/>
+    </g>
+    <circle cx="16" cy="16" r="3.5" fill="#FFFFFF" fill-opacity="0.95"/>
+    <circle cx="16" cy="16" r="2.5" fill="url(#dark-busy-relief)"/>
+  </g></svg>
+<text x="612" y="504" fill="#B4B2A9">Busy</text>
+<svg x="748" y="416" width="64" height="64" viewBox="0 0 32 32" overflow="visible"><defs>
+    <radialGradient id="dark-precision-relief" cx="40%" cy="32%" r="75%">
+      <stop offset="0" stop-color="#4A4A47"/>
+      <stop offset="0.6" stop-color="#2C2C2A"/>
+      <stop offset="1" stop-color="#1A1A19"/>
+    </radialGradient>
+    <filter id="dark-precision-ombre" x="-50%" y="-50%" width="200%" height="200%">
+      <feDropShadow dx="0" dy="1" stdDeviation="1.3" flood-color="#000000" flood-opacity="0.35"/>
+    </filter>
+  </defs>
+  <g filter="url(#dark-precision-ombre)">
+    <circle cx="16" cy="16" r="3.2" fill="#FFFFFF" fill-opacity="0.95"/>
+    <circle cx="16" cy="16" r="2.2" fill="url(#dark-precision-relief)"/>
+    <path d="M16 6.5 V10.5 M16 21.5 V25.5 M6.5 16 H10.5 M21.5 16 H25.5" fill="none" stroke="#FFFFFF" stroke-opacity="0.95" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M16 6.5 V10.5 M16 21.5 V25.5 M6.5 16 H10.5 M21.5 16 H25.5" fill="none" stroke="#2C2C2A" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+  </g></svg>
+<text x="780" y="504" fill="#B4B2A9">Precision Select</text>
+<svg x="916" y="416" width="64" height="64" viewBox="0 0 32 32" overflow="visible"><defs>
+    <radialGradient id="dark-text-relief" cx="40%" cy="32%" r="75%">
+      <stop offset="0" stop-color="#4A4A47"/>
+      <stop offset="0.6" stop-color="#2C2C2A"/>
+      <stop offset="1" stop-color="#1A1A19"/>
+    </radialGradient>
+    <filter id="dark-text-ombre" x="-50%" y="-50%" width="200%" height="200%">
+      <feDropShadow dx="0" dy="1" stdDeviation="1.3" flood-color="#000000" flood-opacity="0.35"/>
+    </filter>
+  </defs>
+  <g filter="url(#dark-text-ombre)">
+    <rect x="13.4" y="5.4" width="5.2" height="21.2" rx="2.6" fill="#FFFFFF" fill-opacity="0.95"/>
+    <rect x="14.4" y="6.4" width="3.2" height="19.2" rx="1.6" fill="url(#dark-text-relief)"/>
+  </g></svg>
+<text x="948" y="504" fill="#B4B2A9">Text Select</text>
+<svg x="76" y="528" width="64" height="64" viewBox="0 0 32 32" overflow="visible"><defs>
+    <radialGradient id="dark-handwriting-relief" cx="40%" cy="32%" r="75%">
+      <stop offset="0" stop-color="#4A4A47"/>
+      <stop offset="0.6" stop-color="#2C2C2A"/>
+      <stop offset="1" stop-color="#1A1A19"/>
+    </radialGradient>
+    <filter id="dark-handwriting-ombre" x="-50%" y="-50%" width="200%" height="200%">
+      <feDropShadow dx="0" dy="1" stdDeviation="1.3" flood-color="#000000" flood-opacity="0.35"/>
+    </filter>
+  </defs>
+  <g filter="url(#dark-handwriting-ombre)">
+    <circle cx="16" cy="16" r="6.5" fill="#FFFFFF" fill-opacity="0.95"/>
+    <circle cx="16" cy="16" r="5.5" fill="url(#dark-handwriting-relief)"/>
+    <path d="M20.6 13.6 L19.8 15.8 L22 15 L26.4 10.6 L25 9.2 Z" fill="#2C2C2A" stroke="#FFFFFF" stroke-opacity="0.95" stroke-width="1.6" stroke-linejoin="round" paint-order="stroke"/>
+  </g></svg>
+<text x="108" y="616" fill="#B4B2A9">Handwriting</text>
+<svg x="244" y="528" width="64" height="64" viewBox="0 0 32 32" overflow="visible"><defs>
+    <radialGradient id="dark-unavailable-relief" cx="40%" cy="32%" r="75%">
+      <stop offset="0" stop-color="#4A4A47"/>
+      <stop offset="0.6" stop-color="#2C2C2A"/>
+      <stop offset="1" stop-color="#1A1A19"/>
+    </radialGradient>
+    <filter id="dark-unavailable-ombre" x="-50%" y="-50%" width="200%" height="200%">
+      <feDropShadow dx="0" dy="1" stdDeviation="1.3" flood-color="#000000" flood-opacity="0.35"/>
+    </filter>
+  </defs>
+  <g filter="url(#dark-unavailable-ombre)">
+    <circle cx="16" cy="16" r="8" fill="#FFFFFF" fill-opacity="0.95"/>
+    <circle cx="16" cy="16" r="7" fill="url(#dark-unavailable-relief)"/>
+    <path d="M11.8 20.2 L20.2 11.8" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round"/>
+  </g></svg>
+<text x="276" y="616" fill="#B4B2A9">Unavailable</text>
+<svg x="412" y="528" width="64" height="64" viewBox="0 0 32 32" overflow="visible"><defs>
+    <radialGradient id="dark-resize-ns-relief" cx="40%" cy="32%" r="75%">
+      <stop offset="0" stop-color="#4A4A47"/>
+      <stop offset="0.6" stop-color="#2C2C2A"/>
+      <stop offset="1" stop-color="#1A1A19"/>
+    </radialGradient>
+    <filter id="dark-resize-ns-ombre" x="-50%" y="-50%" width="200%" height="200%">
+      <feDropShadow dx="0" dy="1" stdDeviation="1.3" flood-color="#000000" flood-opacity="0.35"/>
+    </filter>
+  </defs>
+  <g filter="url(#dark-resize-ns-ombre)">
+    <circle cx="16" cy="16" r="5" fill="#FFFFFF" fill-opacity="0.95"/>
+    <circle cx="16" cy="16" r="4" fill="url(#dark-resize-ns-relief)"/>
+    <path d="M12.8 9.8 L16 6.6 L19.2 9.8" fill="none" stroke="#FFFFFF" stroke-opacity="0.95" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M12.8 9.8 L16 6.6 L19.2 9.8" fill="none" stroke="#2C2C2A" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M12.8 22.2 L16 25.4 L19.2 22.2" fill="none" stroke="#FFFFFF" stroke-opacity="0.95" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M12.8 22.2 L16 25.4 L19.2 22.2" fill="none" stroke="#2C2C2A" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+  </g></svg>
+<text x="444" y="616" fill="#B4B2A9">Vertical Resize</text>
+<svg x="580" y="528" width="64" height="64" viewBox="0 0 32 32" overflow="visible"><defs>
+    <radialGradient id="dark-resize-we-relief" cx="40%" cy="32%" r="75%">
+      <stop offset="0" stop-color="#4A4A47"/>
+      <stop offset="0.6" stop-color="#2C2C2A"/>
+      <stop offset="1" stop-color="#1A1A19"/>
+    </radialGradient>
+    <filter id="dark-resize-we-ombre" x="-50%" y="-50%" width="200%" height="200%">
+      <feDropShadow dx="0" dy="1" stdDeviation="1.3" flood-color="#000000" flood-opacity="0.35"/>
+    </filter>
+  </defs>
+  <g filter="url(#dark-resize-we-ombre)">
+    <circle cx="16" cy="16" r="5" fill="#FFFFFF" fill-opacity="0.95"/>
+    <circle cx="16" cy="16" r="4" fill="url(#dark-resize-we-relief)"/>
+    <g transform="rotate(90 16 16)">
+    <path d="M12.8 9.8 L16 6.6 L19.2 9.8" fill="none" stroke="#FFFFFF" stroke-opacity="0.95" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M12.8 9.8 L16 6.6 L19.2 9.8" fill="none" stroke="#2C2C2A" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M12.8 22.2 L16 25.4 L19.2 22.2" fill="none" stroke="#FFFFFF" stroke-opacity="0.95" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M12.8 22.2 L16 25.4 L19.2 22.2" fill="none" stroke="#2C2C2A" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  </g></svg>
+<text x="612" y="616" fill="#B4B2A9">Horizontal Resize</text>
+<svg x="748" y="528" width="64" height="64" viewBox="0 0 32 32" overflow="visible"><defs>
+    <radialGradient id="dark-resize-nwse-relief" cx="40%" cy="32%" r="75%">
+      <stop offset="0" stop-color="#4A4A47"/>
+      <stop offset="0.6" stop-color="#2C2C2A"/>
+      <stop offset="1" stop-color="#1A1A19"/>
+    </radialGradient>
+    <filter id="dark-resize-nwse-ombre" x="-50%" y="-50%" width="200%" height="200%">
+      <feDropShadow dx="0" dy="1" stdDeviation="1.3" flood-color="#000000" flood-opacity="0.35"/>
+    </filter>
+  </defs>
+  <g filter="url(#dark-resize-nwse-ombre)">
+    <circle cx="16" cy="16" r="5" fill="#FFFFFF" fill-opacity="0.95"/>
+    <circle cx="16" cy="16" r="4" fill="url(#dark-resize-nwse-relief)"/>
+    <g transform="rotate(-45 16 16)">
+    <path d="M12.8 9.8 L16 6.6 L19.2 9.8" fill="none" stroke="#FFFFFF" stroke-opacity="0.95" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M12.8 9.8 L16 6.6 L19.2 9.8" fill="none" stroke="#2C2C2A" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M12.8 22.2 L16 25.4 L19.2 22.2" fill="none" stroke="#FFFFFF" stroke-opacity="0.95" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M12.8 22.2 L16 25.4 L19.2 22.2" fill="none" stroke="#2C2C2A" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  </g></svg>
+<text x="780" y="616" fill="#B4B2A9">Diagonal Resize 1</text>
+<svg x="916" y="528" width="64" height="64" viewBox="0 0 32 32" overflow="visible"><defs>
+    <radialGradient id="dark-resize-nesw-relief" cx="40%" cy="32%" r="75%">
+      <stop offset="0" stop-color="#4A4A47"/>
+      <stop offset="0.6" stop-color="#2C2C2A"/>
+      <stop offset="1" stop-color="#1A1A19"/>
+    </radialGradient>
+    <filter id="dark-resize-nesw-ombre" x="-50%" y="-50%" width="200%" height="200%">
+      <feDropShadow dx="0" dy="1" stdDeviation="1.3" flood-color="#000000" flood-opacity="0.35"/>
+    </filter>
+  </defs>
+  <g filter="url(#dark-resize-nesw-ombre)">
+    <circle cx="16" cy="16" r="5" fill="#FFFFFF" fill-opacity="0.95"/>
+    <circle cx="16" cy="16" r="4" fill="url(#dark-resize-nesw-relief)"/>
+    <g transform="rotate(45 16 16)">
+    <path d="M12.8 9.8 L16 6.6 L19.2 9.8" fill="none" stroke="#FFFFFF" stroke-opacity="0.95" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M12.8 9.8 L16 6.6 L19.2 9.8" fill="none" stroke="#2C2C2A" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M12.8 22.2 L16 25.4 L19.2 22.2" fill="none" stroke="#FFFFFF" stroke-opacity="0.95" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M12.8 22.2 L16 25.4 L19.2 22.2" fill="none" stroke="#2C2C2A" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  </g></svg>
+<text x="948" y="616" fill="#B4B2A9">Diagonal Resize 2</text>
+<svg x="76" y="640" width="64" height="64" viewBox="0 0 32 32" overflow="visible"><defs>
+    <radialGradient id="dark-move-relief" cx="40%" cy="32%" r="75%">
+      <stop offset="0" stop-color="#4A4A47"/>
+      <stop offset="0.6" stop-color="#2C2C2A"/>
+      <stop offset="1" stop-color="#1A1A19"/>
+    </radialGradient>
+    <filter id="dark-move-ombre" x="-50%" y="-50%" width="200%" height="200%">
+      <feDropShadow dx="0" dy="1" stdDeviation="1.3" flood-color="#000000" flood-opacity="0.35"/>
+    </filter>
+  </defs>
+  <g filter="url(#dark-move-ombre)">
+    <circle cx="16" cy="16" r="4.5" fill="#FFFFFF" fill-opacity="0.95"/>
+    <circle cx="16" cy="16" r="3.5" fill="url(#dark-move-relief)"/>
+    <path d="M12.8 9.8 L16 6.6 L19.2 9.8" fill="none" stroke="#FFFFFF" stroke-opacity="0.95" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M12.8 9.8 L16 6.6 L19.2 9.8" fill="none" stroke="#2C2C2A" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M12.8 22.2 L16 25.4 L19.2 22.2" fill="none" stroke="#FFFFFF" stroke-opacity="0.95" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M12.8 22.2 L16 25.4 L19.2 22.2" fill="none" stroke="#2C2C2A" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    <g transform="rotate(90 16 16)">
+    <path d="M12.8 9.8 L16 6.6 L19.2 9.8" fill="none" stroke="#FFFFFF" stroke-opacity="0.95" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M12.8 9.8 L16 6.6 L19.2 9.8" fill="none" stroke="#2C2C2A" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M12.8 22.2 L16 25.4 L19.2 22.2" fill="none" stroke="#FFFFFF" stroke-opacity="0.95" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M12.8 22.2 L16 25.4 L19.2 22.2" fill="none" stroke="#2C2C2A" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  </g></svg>
+<text x="108" y="728" fill="#B4B2A9">Move</text>
+<svg x="244" y="640" width="64" height="64" viewBox="0 0 32 32" overflow="visible"><defs>
+    <radialGradient id="dark-alternate-relief" cx="40%" cy="32%" r="75%">
+      <stop offset="0" stop-color="#4A4A47"/>
+      <stop offset="0.6" stop-color="#2C2C2A"/>
+      <stop offset="1" stop-color="#1A1A19"/>
+    </radialGradient>
+    <filter id="dark-alternate-ombre" x="-50%" y="-50%" width="200%" height="200%">
+      <feDropShadow dx="0" dy="1" stdDeviation="1.3" flood-color="#000000" flood-opacity="0.35"/>
+    </filter>
+  </defs>
+  <g filter="url(#dark-alternate-ombre)">
+    <circle cx="16" cy="16" r="6" fill="#FFFFFF" fill-opacity="0.95"/>
+    <circle cx="16" cy="16" r="5" fill="url(#dark-alternate-relief)"/>
+    <path d="M12.5 9 L16 5.5 L19.5 9" fill="none" stroke="#FFFFFF" stroke-opacity="0.95" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M12.5 9 L16 5.5 L19.5 9" fill="none" stroke="#2C2C2A" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+  </g></svg>
+<text x="276" y="728" fill="#B4B2A9">Alternate Select</text>
+<svg x="412" y="640" width="64" height="64" viewBox="0 0 32 32" overflow="visible"><defs>
+    <radialGradient id="dark-link-relief" cx="40%" cy="32%" r="75%">
+      <stop offset="0" stop-color="#4A4A47"/>
+      <stop offset="0.6" stop-color="#2C2C2A"/>
+      <stop offset="1" stop-color="#1A1A19"/>
+    </radialGradient>
+    <filter id="dark-link-ombre" x="-50%" y="-50%" width="200%" height="200%">
+      <feDropShadow dx="0" dy="1" stdDeviation="1.3" flood-color="#000000" flood-opacity="0.35"/>
+    </filter>
+  </defs>
+  <g filter="url(#dark-link-ombre)">
+    <circle cx="16" cy="16" r="7" fill="#FFFFFF" fill-opacity="0.95"/>
+    <circle cx="16" cy="16" r="6" fill="url(#dark-link-relief)"/>
+    <circle cx="16" cy="16" r="9.4" fill="none" stroke="#FFFFFF" stroke-opacity="0.95" stroke-width="2.8"/>
+    <circle cx="16" cy="16" r="9.4" fill="none" stroke="#2C2C2A" stroke-width="1.2"/>
+  </g></svg>
+<text x="444" y="728" fill="#B4B2A9">Link Select</text>
+<svg x="580" y="640" width="64" height="64" viewBox="0 0 32 32" overflow="visible"><defs>
+    <radialGradient id="dark-location-relief" cx="40%" cy="32%" r="75%">
+      <stop offset="0" stop-color="#4A4A47"/>
+      <stop offset="0.6" stop-color="#2C2C2A"/>
+      <stop offset="1" stop-color="#1A1A19"/>
+    </radialGradient>
+    <filter id="dark-location-ombre" x="-50%" y="-50%" width="200%" height="200%">
+      <feDropShadow dx="0" dy="1" stdDeviation="1.3" flood-color="#000000" flood-opacity="0.35"/>
+    </filter>
+  </defs>
+  <g filter="url(#dark-location-ombre)">
+    <circle cx="16" cy="16" r="7" fill="#FFFFFF" fill-opacity="0.95"/>
+    <circle cx="16" cy="16" r="6" fill="url(#dark-location-relief)"/>
+    <path d="M23 13.4 C21 11.2 20 9.8 20 8.2 A3 3 0 0 1 26 8.2 C26 9.8 25 11.2 23 13.4 Z" fill="#2C2C2A" stroke="#FFFFFF" stroke-opacity="0.95" stroke-width="1.6" stroke-linejoin="round" paint-order="stroke"/>
+    <circle cx="23" cy="8.2" r="1" fill="#FFFFFF"/>
+  </g></svg>
+<text x="612" y="728" fill="#B4B2A9">Location Select</text>
+<svg x="748" y="640" width="64" height="64" viewBox="0 0 32 32" overflow="visible"><defs>
+    <radialGradient id="dark-person-relief" cx="40%" cy="32%" r="75%">
+      <stop offset="0" stop-color="#4A4A47"/>
+      <stop offset="0.6" stop-color="#2C2C2A"/>
+      <stop offset="1" stop-color="#1A1A19"/>
+    </radialGradient>
+    <filter id="dark-person-ombre" x="-50%" y="-50%" width="200%" height="200%">
+      <feDropShadow dx="0" dy="1" stdDeviation="1.3" flood-color="#000000" flood-opacity="0.35"/>
+    </filter>
+  </defs>
+  <g filter="url(#dark-person-ombre)">
+    <circle cx="16" cy="16" r="7" fill="#FFFFFF" fill-opacity="0.95"/>
+    <circle cx="16" cy="16" r="6" fill="url(#dark-person-relief)"/>
+    <path d="M23 9.2 A1.9 1.9 0 1 0 23 5.4 A1.9 1.9 0 1 0 23 9.2 Z" fill="#2C2C2A" stroke="#FFFFFF" stroke-opacity="0.95" stroke-width="1.6" stroke-linejoin="round" paint-order="stroke"/>
+    <path d="M19.6 13.4 C19.6 9.6 26.4 9.6 26.4 13.4 Z" fill="#2C2C2A" stroke="#FFFFFF" stroke-opacity="0.95" stroke-width="1.6" stroke-linejoin="round" paint-order="stroke"/>
+  </g></svg>
+<text x="780" y="728" fill="#B4B2A9">Person Select</text>
+</svg>

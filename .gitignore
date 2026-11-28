@@ -1,0 +1,6 @@
+node_modules/
+build/
+preview/
+.superpowers/
+.claude/
+docs/superpowers/

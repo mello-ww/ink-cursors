@@ -1,0 +1,36 @@
+; "Ink" cursor pack - right-click this file, then Install
+[Version]
+signature="$CHICAGO$"
+
+[DefaultInstall]
+CopyFiles = Scheme.Cur
+AddReg = Scheme.Reg
+
+[DestinationDirs]
+Scheme.Cur = 10,"%CUR_DIR%"
+
+[Scheme.Reg]
+HKCU,"Control Panel\Cursors\Schemes","%SCHEME_NAME%",0x00020000,"%10%\%CUR_DIR%\normal.cur,%10%\%CUR_DIR%\help.cur,%10%\%CUR_DIR%\working.ani,%10%\%CUR_DIR%\busy.ani,%10%\%CUR_DIR%\precision.cur,%10%\%CUR_DIR%\text.cur,%10%\%CUR_DIR%\handwriting.cur,%10%\%CUR_DIR%\unavailable.cur,%10%\%CUR_DIR%\resize-ns.cur,%10%\%CUR_DIR%\resize-we.cur,%10%\%CUR_DIR%\resize-nwse.cur,%10%\%CUR_DIR%\resize-nesw.cur,%10%\%CUR_DIR%\move.cur,%10%\%CUR_DIR%\alternate.cur,%10%\%CUR_DIR%\link.cur,%10%\%CUR_DIR%\location.cur,%10%\%CUR_DIR%\person.cur"
+
+[Scheme.Cur]
+normal.cur
+help.cur
+working.ani
+busy.ani
+precision.cur
+text.cur
+handwriting.cur
+unavailable.cur
+resize-ns.cur
+resize-we.cur
+resize-nwse.cur
+resize-nesw.cur
+move.cur
+alternate.cur
+link.cur
+location.cur
+person.cur
+
+[Strings]
+CUR_DIR = "Cursors\Ink"
+SCHEME_NAME = "Ink"

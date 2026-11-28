@@ -1,0 +1,15 @@
+{
+  "name": "ink-cursors",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Ink cursor pack for Windows, built from SVG sources",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "verify": "node scripts/verify.mjs",
+    "test": "node --test \"scripts/test/*.test.mjs\""
+  },
+  "dependencies": {
+    "@resvg/resvg-js": "^2.6.2"
+  }
+}
