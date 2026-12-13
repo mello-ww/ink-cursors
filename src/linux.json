@@ -1,0 +1,271 @@
+[
+  {
+    "name": "default",
+    "svg": "normal.svg",
+    "animated": false,
+    "label": "Normal Select",
+    "linuxOnly": false,
+    "aliases": [
+      "left_ptr",
+      "arrow",
+      "top_left_arrow",
+      "left_arrow"
+    ]
+  },
+  {
+    "name": "help",
+    "svg": "help.svg",
+    "animated": false,
+    "label": "Help Select",
+    "linuxOnly": false,
+    "aliases": [
+      "question_arrow",
+      "whats_this",
+      "left_ptr_help"
+    ]
+  },
+  {
+    "name": "progress",
+    "svg": "working.svg",
+    "animated": true,
+    "label": "Working in Background",
+    "linuxOnly": false,
+    "aliases": [
+      "left_ptr_watch",
+      "half-busy"
+    ]
+  },
+  {
+    "name": "wait",
+    "svg": "busy.svg",
+    "animated": true,
+    "label": "Busy",
+    "linuxOnly": false,
+    "aliases": [
+      "watch"
+    ]
+  },
+  {
+    "name": "crosshair",
+    "svg": "precision.svg",
+    "animated": false,
+    "label": "Precision Select",
+    "linuxOnly": false,
+    "aliases": [
+      "cross",
+      "tcross",
+      "cross_reverse",
+      "diamond_cross",
+      "cell",
+      "plus"
+    ]
+  },
+  {
+    "name": "text",
+    "svg": "text.svg",
+    "animated": false,
+    "label": "Text Select",
+    "linuxOnly": false,
+    "aliases": [
+      "xterm",
+      "ibeam",
+      "vertical-text"
+    ]
+  },
+  {
+    "name": "pencil",
+    "svg": "handwriting.svg",
+    "animated": false,
+    "label": "Handwriting",
+    "linuxOnly": false,
+    "aliases": [
+      "draft"
+    ]
+  },
+  {
+    "name": "not-allowed",
+    "svg": "unavailable.svg",
+    "animated": false,
+    "label": "Unavailable",
+    "linuxOnly": false,
+    "aliases": [
+      "no-drop",
+      "forbidden",
+      "crossed_circle",
+      "circle",
+      "dnd-no-drop",
+      "dnd-none"
+    ]
+  },
+  {
+    "name": "ns-resize",
+    "svg": "resize-ns.svg",
+    "animated": false,
+    "label": "Vertical Resize",
+    "linuxOnly": false,
+    "aliases": [
+      "n-resize",
+      "s-resize",
+      "row-resize",
+      "size_ver",
+      "v_double_arrow",
+      "sb_v_double_arrow",
+      "top_side",
+      "bottom_side",
+      "split_v"
+    ]
+  },
+  {
+    "name": "ew-resize",
+    "svg": "resize-we.svg",
+    "animated": false,
+    "label": "Horizontal Resize",
+    "linuxOnly": false,
+    "aliases": [
+      "e-resize",
+      "w-resize",
+      "col-resize",
+      "size_hor",
+      "h_double_arrow",
+      "sb_h_double_arrow",
+      "left_side",
+      "right_side",
+      "split_h"
+    ]
+  },
+  {
+    "name": "nwse-resize",
+    "svg": "resize-nwse.svg",
+    "animated": false,
+    "label": "Diagonal Resize 1",
+    "linuxOnly": false,
+    "aliases": [
+      "nw-resize",
+      "se-resize",
+      "size_fdiag",
+      "bd_double_arrow",
+      "top_left_corner",
+      "bottom_right_corner"
+    ]
+  },
+  {
+    "name": "nesw-resize",
+    "svg": "resize-nesw.svg",
+    "animated": false,
+    "label": "Diagonal Resize 2",
+    "linuxOnly": false,
+    "aliases": [
+      "ne-resize",
+      "sw-resize",
+      "size_bdiag",
+      "fd_double_arrow",
+      "top_right_corner",
+      "bottom_left_corner"
+    ]
+  },
+  {
+    "name": "move",
+    "svg": "move.svg",
+    "animated": false,
+    "label": "Move",
+    "linuxOnly": false,
+    "aliases": [
+      "all-scroll",
+      "all-resize",
+      "fleur",
+      "size_all",
+      "dnd-move"
+    ]
+  },
+  {
+    "name": "up-arrow",
+    "svg": "alternate.svg",
+    "animated": false,
+    "label": "Alternate Select",
+    "linuxOnly": false,
+    "aliases": [
+      "center_ptr",
+      "sb_up_arrow"
+    ]
+  },
+  {
+    "name": "pointer",
+    "svg": "link.svg",
+    "animated": false,
+    "label": "Link Select",
+    "linuxOnly": false,
+    "aliases": [
+      "hand",
+      "hand1",
+      "hand2",
+      "pointing_hand"
+    ]
+  },
+  {
+    "name": "grab",
+    "svg": "grab.svg",
+    "animated": false,
+    "label": "Grab",
+    "linuxOnly": true,
+    "aliases": [
+      "openhand",
+      "hand-grab"
+    ]
+  },
+  {
+    "name": "grabbing",
+    "svg": "grabbing.svg",
+    "animated": false,
+    "label": "Grabbing",
+    "linuxOnly": true,
+    "aliases": [
+      "closedhand"
+    ]
+  },
+  {
+    "name": "zoom-in",
+    "svg": "zoom-in.svg",
+    "animated": false,
+    "label": "Zoom In",
+    "linuxOnly": true,
+    "aliases": []
+  },
+  {
+    "name": "zoom-out",
+    "svg": "zoom-out.svg",
+    "animated": false,
+    "label": "Zoom Out",
+    "linuxOnly": true,
+    "aliases": []
+  },
+  {
+    "name": "copy",
+    "svg": "copy.svg",
+    "animated": false,
+    "label": "Copy",
+    "linuxOnly": true,
+    "aliases": [
+      "dnd-copy",
+      "dnd-ask"
+    ]
+  },
+  {
+    "name": "alias",
+    "svg": "alias.svg",
+    "animated": false,
+    "label": "Alias",
+    "linuxOnly": true,
+    "aliases": [
+      "link",
+      "dnd-link"
+    ]
+  },
+  {
+    "name": "context-menu",
+    "svg": "context-menu.svg",
+    "animated": false,
+    "label": "Context Menu",
+    "linuxOnly": true,
+    "aliases": []
+  }
+]
