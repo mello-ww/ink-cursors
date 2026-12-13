@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Checks the Linux theme archive with the real Linux tools:
 #   1. every Xcursor file and alias loads with libXcursor,
-#   2. hyprcursor-util can extract every .hlc,
+#   2. libhyprcursor (what Hyprland uses) loads every shape and alias from the .hlc files,
 #   3. librsvg renders every SVG inside the .hlc files to a non-empty image.
 # Usage: scripts/ci/check-theme.sh dist/Ink-linux.tar.gz
 set -euo pipefail
@@ -25,16 +25,11 @@ for shape in progress wait; do
 done
 echo "$count cursor names checked"
 
-echo "== hyprcursor (hyprcursor-util --extract)"
-hlcs=$(find "$theme/hyprcursors" -name '*.hlc' | wc -l)
-if hyprcursor-util --extract "$theme" --output "$work/extracted"; then
-  metas=$(find "$work/extracted" -name 'meta.hl' | wc -l)
-  echo "$metas meta.hl extracted for $hlcs .hlc files"
-  [ "$metas" -eq "$hlcs" ] || { echo "FAIL extracted $metas shapes, expected $hlcs"; fail=1; }
-else
-  echo "FAIL hyprcursor-util could not extract the theme"
-  fail=1
-fi
+echo "== hyprcursor (libhyprcursor)"
+mkdir -p "$HOME/.local/share/icons"
+rm -rf "$HOME/.local/share/icons/Ink"
+cp -a "$theme" "$HOME/.local/share/icons/"
+python3 "$here/hyprcursor_load.py" "$theme" || fail=1
 
 echo "== SVG rendering (librsvg)"
 svgs=0

@@ -17,8 +17,13 @@ jobs:
       - run: npm run build
       - run: npm run verify
       - name: Committed files match the build
+        # gzip bytes depend on the zlib build (Node on Windows vs Arch), so the Linux
+        # archive is compared uncompressed; everything else byte for byte.
         run: |
           git config --global --add safe.directory "$GITHUB_WORKSPACE"
-          git diff --exit-code -- dist docs/demo.svg
-      - name: Load the theme with libXcursor, hyprcursor-util and librsvg
+          git diff --exit-code -- dist/Ink docs/demo.svg
+          git show HEAD:dist/Ink-linux.tar.gz | gzip -dc > "$RUNNER_TEMP/committed.tar"
+          gzip -dc dist/Ink-linux.tar.gz > "$RUNNER_TEMP/built.tar"
+          cmp "$RUNNER_TEMP/committed.tar" "$RUNNER_TEMP/built.tar"
+      - name: Load the theme with libXcursor, libhyprcursor and librsvg
         run: bash scripts/ci/check-theme.sh dist/Ink-linux.tar.gz

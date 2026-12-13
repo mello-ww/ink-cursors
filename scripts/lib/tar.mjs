@@ -65,7 +65,11 @@ export function readTar(buf) {
   return out;
 }
 
-/** gzip with a zero mtime and a fixed OS byte (3, Unix), so output is the same on every platform. */
+/**
+ * gzip with a zero mtime and a fixed OS byte (3, Unix). The header is then fixed everywhere, but
+ * the compressed bytes still depend on the zlib build: the output is identical for the same
+ * Node/zlib, and the tar inside is identical everywhere.
+ */
 export function gzipStable(buf) {
   const gz = gzipSync(buf, { level: 9 });
   gz[9] = 3;
