@@ -1,0 +1,24 @@
+name: linux
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  theme:
+    runs-on: ubuntu-latest
+    container: archlinux:latest
+    steps:
+      - name: Install tools
+        run: pacman -Syu --noconfirm --needed git nodejs npm hyprcursor libxcursor librsvg python unzip
+      - uses: actions/checkout@v4
+      - run: npm ci
+      - run: npm test
+      - run: npm run build
+      - run: npm run verify
+      - name: Committed files match the build
+        run: |
+          git config --global --add safe.directory "$GITHUB_WORKSPACE"
+          git diff --exit-code -- dist docs/demo.svg
+      - name: Load the theme with libXcursor, hyprcursor-util and librsvg
+        run: bash scripts/ci/check-theme.sh dist/Ink-linux.tar.gz
