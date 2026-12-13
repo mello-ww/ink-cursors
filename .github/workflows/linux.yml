@@ -10,7 +10,7 @@ jobs:
     container: archlinux:latest
     steps:
       - name: Install tools
-        run: pacman -Syu --noconfirm --needed git nodejs npm hyprcursor libxcursor librsvg python unzip
+        run: pacman -Syu --noconfirm --needed git nodejs npm hyprcursor libxcursor librsvg python unzip diffutils
       - uses: actions/checkout@v4
       - run: npm ci
       - run: npm test
