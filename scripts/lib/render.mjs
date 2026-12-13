@@ -1,9 +1,13 @@
 import { Resvg } from '@resvg/resvg-js';
 
-/** Renders an SVG to straight (non-premultiplied) RGBA pixels, row 0 at the top. */
-export function renderSvg(svg, size) {
+/**
+ * Renders an SVG to RGBA pixels, row 0 at the top. Straight alpha by default (Windows cursors);
+ * with `premultiplied: true`, resvg's premultiplied pixels as-is (Xcursor).
+ */
+export function renderSvg(svg, size, { premultiplied = false } = {}) {
   const r = new Resvg(svg, { fitTo: { mode: 'width', value: size }, background: 'rgba(0,0,0,0)' }).render();
   const rgba = Buffer.from(r.pixels); // resvg returns premultiplied alpha
+  if (premultiplied) return { width: r.width, height: r.height, rgba };
   for (let i = 0; i < rgba.length; i += 4) {
     const a = rgba[i + 3];
     if (a > 0 && a < 255) {

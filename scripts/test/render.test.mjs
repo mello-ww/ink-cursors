@@ -29,6 +29,14 @@ test('spinFrames throws without #spin', () => {
   assert.throws(() => spinFrames(circle, 24), /spin/);
 });
 
+test('render: premultiplied option returns raw resvg pixels', () => {
+  const half = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 4 4"><rect width="4" height="4" fill="#FF0000" fill-opacity="0.5"/></svg>';
+  const [r, g, b, a] = renderSvg(half, 4, { premultiplied: true }).rgba;
+  assert.ok(a > 120 && a < 136, `alpha ${a}`);
+  assert.ok(Math.abs(r - a) <= 1, `red ${r} should equal alpha ${a}`);
+  assert.equal(g + b, 0);
+});
+
 test('renderSvg returns straight (non-premultiplied) alpha', () => {
   const half = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 4 4"><rect width="4" height="4" fill="#FF0000" fill-opacity="0.5"/></svg>';
   const [r, g, b, a] = renderSvg(half, 4).rgba;
