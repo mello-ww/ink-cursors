@@ -4,14 +4,14 @@
  */
 const COLS = 6;
 const CELL_W = 168;
-const CELL_H = 112;
+const CELL_H = 124;
 const ICON = 64;
 const PAD = 24;
 const TURN = '1.2s'; // 24 frames x 3 jiffies, same as the .ani files
 
 const PANELS = [
-  { name: 'light', bg: '#F1EFE8', text: '#5F5E5A' },
-  { name: 'dark', bg: '#1A1A19', text: '#B4B2A9' },
+  { name: 'light', bg: '#F1EFE8', text: '#5F5E5A', note: '#8A8880' },
+  { name: 'dark', bg: '#1A1A19', text: '#B4B2A9', note: '#7C7A73' },
 ];
 
 const esc = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
@@ -33,8 +33,9 @@ function inner(source, prefix, animated) {
   return body.trim();
 }
 
-export function buildDemo(roles) {
-  const rows = Math.ceil(roles.length / COLS);
+/** @param cursors Array<{id, label, source, animated, linuxOnly}> */
+export function buildDemo(cursors) {
+  const rows = Math.ceil(cursors.length / COLS);
   const panelW = COLS * CELL_W + 2 * PAD;
   const panelH = rows * CELL_H + 2 * PAD;
   const height = PANELS.length * panelH;
@@ -42,15 +43,16 @@ export function buildDemo(roles) {
   PANELS.forEach((p, pi) => {
     const top = pi * panelH;
     parts.push(`<rect x="0" y="${top}" width="${panelW}" height="${panelH}" fill="${p.bg}"/>`);
-    roles.forEach((r, i) => {
+    cursors.forEach((r, i) => {
       const cx = PAD + (i % COLS) * CELL_W + CELL_W / 2;
       const y = top + PAD + Math.floor(i / COLS) * CELL_H;
       parts.push(
         `<svg x="${cx - ICON / 2}" y="${y + 8}" width="${ICON}" height="${ICON}" viewBox="0 0 32 32" overflow="visible">` +
-          inner(r.source, `${p.name}-${r.file}`, r.animated) +
+          inner(r.source, `${p.name}-${r.id}`, r.animated) +
           '</svg>',
         `<text x="${cx}" y="${y + 96}" fill="${p.text}">${esc(r.label)}</text>`,
       );
+      if (r.linuxOnly) parts.push(`<text x="${cx}" y="${y + 112}" fill="${p.note}" font-size="10">Linux only</text>`);
     });
   });
   return [

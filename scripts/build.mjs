@@ -7,6 +7,7 @@ import { encodeAni } from './lib/ani.mjs';
 import { buildInf } from './lib/inf.mjs';
 import { buildPreview } from './lib/preview.mjs';
 import { buildDemo } from './lib/demo.mjs';
+import { buildLinuxTheme } from './lib/linux.mjs';
 
 export const SIZES = [32, 48, 64, 96, 128];
 /** From this size up, images are stored as PNG: an all-DIB .ani frame exceeds the Windows limit. */
@@ -22,6 +23,20 @@ export function loadRoles() {
   return roles.map((r) => ({ ...r, source: readFileSync(join(SRC, 'svg', r.svg), 'utf8') }));
 }
 
+/** Linux shapes from src/linux.json, each with its SVG source. */
+export function loadLinuxShapes() {
+  const shapes = JSON.parse(readFileSync(join(SRC, 'linux.json'), 'utf8'));
+  return shapes.map((s) => ({ ...s, source: readFileSync(join(SRC, 'svg', s.svg), 'utf8') }));
+}
+
+/** Cursors shown in the README demo: the 17 Windows roles, then the Linux-only shapes. */
+export function demoCursors(roles, shapes) {
+  return [
+    ...roles.map((r) => ({ label: r.label, source: r.source, animated: r.animated, linuxOnly: false, id: r.file })),
+    ...shapes.filter((s) => s.linuxOnly).map((s) => ({ label: s.label, source: s.source, animated: s.animated, linuxOnly: true, id: s.name })),
+  ];
+}
+
 export const outName = (r) => r.file + (r.animated ? '.ani' : '.cur');
 
 function curFromSvg(svg, hotspot) {
@@ -31,8 +46,11 @@ function curFromSvg(svg, hotspot) {
   })));
 }
 
-/** Builds the pack into outDir; with extras, also writes build/png, preview/preview.html and docs/demo.svg. */
-export async function build(outDir, { extras = true } = {}) {
+/**
+ * Builds the Windows pack into outDir; with linuxOut, also writes the Linux theme archive there;
+ * with extras, also writes build/png, preview/preview.html and docs/demo.svg.
+ */
+export async function build(outDir, { extras = true, linuxOut } = {}) {
   const roles = loadRoles();
   rmSync(outDir, { recursive: true, force: true });
   mkdirSync(outDir, { recursive: true });
@@ -46,6 +64,7 @@ export async function build(outDir, { extras = true } = {}) {
   }
   writeFileSync(join(outDir, 'install.inf'), buildInf(roles));
   writeFileSync(join(outDir, 'README.txt'), readFileSync(join(SRC, 'README.txt')));
+  if (linuxOut) writeFileSync(linuxOut, buildLinuxTheme(loadLinuxShapes()));
 
   if (extras) {
     for (const size of SIZES) {
@@ -55,13 +74,15 @@ export async function build(outDir, { extras = true } = {}) {
     }
     mkdirSync(join(ROOT, 'preview'), { recursive: true });
     writeFileSync(join(ROOT, 'preview', 'preview.html'), buildPreview(roles, built));
-    writeFileSync(join(ROOT, 'docs', 'demo.svg'), buildDemo(roles));
+    writeFileSync(join(ROOT, 'docs', 'demo.svg'), buildDemo(demoCursors(roles, loadLinuxShapes())));
   }
   return roles.length;
 }
 
 if (import.meta.url === pathToFileURL(process.argv[1]).href) {
   const out = join(ROOT, 'dist', 'Ink');
-  const n = await build(out);
+  const linuxOut = join(ROOT, 'dist', 'Ink-linux.tar.gz');
+  const n = await build(out, { linuxOut });
   console.log(`${n} cursors written to ${out}`);
+  console.log(`Linux theme written to ${linuxOut}`);
 }

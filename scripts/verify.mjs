@@ -1,6 +1,11 @@
 import { readFileSync, existsSync } from 'node:fs';
 import { join } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
+import { gunzipSync } from 'node:zlib';
+import { readTar } from './lib/tar.mjs';
+import { readZip } from './lib/zip.mjs';
+import { decodeXcursor } from './lib/xcursor.mjs';
+import { XCURSOR_SIZES, FRAME_MS, FRAMES as LINUX_FRAMES } from './lib/linux.mjs';
 
 const SIZES = [32, 48, 64, 96, 128];
 const FRAMES = 24;
@@ -88,13 +93,73 @@ export function verifyDist(dir) {
   return errs;
 }
 
+/** Reads back the Linux theme archive and returns the list of errors (empty when all is well). */
+export function verifyLinux(tarGzPath, theme = 'Ink') {
+  if (!existsSync(tarGzPath)) return [`${tarGzPath}: missing file`];
+  let entries;
+  try {
+    entries = readTar(gunzipSync(readFileSync(tarGzPath)));
+  } catch (e) {
+    return [`${tarGzPath}: ${e.message}`];
+  }
+  const shapes = JSON.parse(readFileSync(join(ROOT, 'src', 'linux.json'), 'utf8'));
+  const byName = new Map(entries.map((e) => [e.name, e]));
+  const errs = [];
+  for (const f of ['index.theme', 'manifest.hl']) if (byName.get(`${theme}/${f}`)?.type !== 'file') errs.push(`${f}: missing file`);
+  for (const s of shapes) {
+    const frames = s.animated ? LINUX_FRAMES : 1;
+    const cur = byName.get(`${theme}/cursors/${s.name}`);
+    if (cur?.type !== 'file') {
+      errs.push(`cursors/${s.name}: missing file`);
+    } else {
+      try {
+        const imgs = decodeXcursor(cur.data);
+        for (const size of XCURSOR_SIZES) {
+          const at = imgs.filter((i) => i.size === size);
+          if (at.length !== frames) errs.push(`cursors/${s.name}: ${at.length} images at ${size} px instead of ${frames}`);
+          for (const i of at) {
+            if (i.width !== size || i.height !== size) errs.push(`cursors/${s.name}: ${size} px image is ${i.width}x${i.height}`);
+            if (i.xhot !== size / 2 || i.yhot !== size / 2) errs.push(`cursors/${s.name}: hotspot ${i.xhot},${i.yhot} instead of ${size / 2},${size / 2} (${size} px)`);
+            if (i.delay !== (s.animated ? FRAME_MS : 0)) errs.push(`cursors/${s.name}: delay ${i.delay} at ${size} px`);
+          }
+        }
+      } catch (e) {
+        errs.push(`cursors/${s.name}: ${e.message}`);
+      }
+    }
+    for (const alias of s.aliases) {
+      const l = byName.get(`${theme}/cursors/${alias}`);
+      if (l?.type !== 'symlink' || l.target !== s.name) errs.push(`cursors/${alias}: missing or wrong link (expected -> ${s.name})`);
+    }
+    const hlcName = `hyprcursors/${s.name}.hlc`;
+    const hlc = byName.get(`${theme}/${hlcName}`);
+    if (hlc?.type !== 'file') {
+      errs.push(`${hlcName}: missing file`);
+      continue;
+    }
+    try {
+      const files = readZip(hlc.data);
+      const meta = files.get('meta.hl')?.toString('utf8');
+      if (!meta) throw new Error('no meta.hl');
+      const sizes = [...meta.matchAll(/^define_size = 0, ([^,\n]+)/gm)].map((m) => m[1]);
+      if (sizes.length !== frames) errs.push(`${hlcName}: ${sizes.length} images instead of ${frames}`);
+      for (const img of sizes) if (!files.has(img)) errs.push(`${hlcName}: ${img} listed but missing`);
+      for (const alias of s.aliases) if (!meta.includes(`define_override = ${alias}\n`)) errs.push(`${hlcName}: no override for ${alias}`);
+    } catch (e) {
+      errs.push(`${hlcName}: ${e.message}`);
+    }
+  }
+  return errs;
+}
+
 if (import.meta.url === pathToFileURL(process.argv[1]).href) {
   const dir = join(ROOT, 'dist', 'Ink');
-  const errs = verifyDist(dir);
+  const linux = join(ROOT, 'dist', 'Ink-linux.tar.gz');
+  const errs = [...verifyDist(dir), ...verifyLinux(linux)];
   if (errs.length) {
     console.error(errs.join('\n'));
     console.error(`${errs.length} problem(s)`);
     process.exit(1);
   }
-  console.log(`OK: ${dir} is valid`);
+  console.log(`OK: ${dir} and ${linux} are valid`);
 }

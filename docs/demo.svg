@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1056" height="768" viewBox="0 0 1056 768" font-family="Segoe UI, system-ui, -apple-system, sans-serif" font-size="12" text-anchor="middle">
+<svg xmlns="http://www.w3.org/2000/svg" width="1056" height="1088" viewBox="0 0 1056 1088" font-family="Segoe UI, system-ui, -apple-system, sans-serif" font-size="12" text-anchor="middle">
 <title>Ink cursor pack</title>
-<rect x="0" y="0" width="1056" height="384" fill="#F1EFE8"/>
+<rect x="0" y="0" width="1056" height="544" fill="#F1EFE8"/>
 <svg x="76" y="32" width="64" height="64" viewBox="0 0 32 32" overflow="visible"><defs>
     <radialGradient id="light-normal-relief" cx="40%" cy="32%" r="75%">
       <stop offset="0" stop-color="#4A4A47"/>
@@ -106,7 +106,7 @@
     <rect x="14.4" y="6.4" width="3.2" height="19.2" rx="1.6" fill="url(#light-text-relief)"/>
   </g></svg>
 <text x="948" y="120" fill="#5F5E5A">Text Select</text>
-<svg x="76" y="144" width="64" height="64" viewBox="0 0 32 32" overflow="visible"><defs>
+<svg x="76" y="156" width="64" height="64" viewBox="0 0 32 32" overflow="visible"><defs>
     <radialGradient id="light-handwriting-relief" cx="40%" cy="32%" r="75%">
       <stop offset="0" stop-color="#4A4A47"/>
       <stop offset="0.6" stop-color="#2C2C2A"/>
@@ -121,8 +121,8 @@
     <circle cx="16" cy="16" r="5.5" fill="url(#light-handwriting-relief)"/>
     <path d="M20.6 13.6 L19.8 15.8 L22 15 L26.4 10.6 L25 9.2 Z" fill="#2C2C2A" stroke="#FFFFFF" stroke-opacity="0.95" stroke-width="1.6" stroke-linejoin="round" paint-order="stroke"/>
   </g></svg>
-<text x="108" y="232" fill="#5F5E5A">Handwriting</text>
-<svg x="244" y="144" width="64" height="64" viewBox="0 0 32 32" overflow="visible"><defs>
+<text x="108" y="244" fill="#5F5E5A">Handwriting</text>
+<svg x="244" y="156" width="64" height="64" viewBox="0 0 32 32" overflow="visible"><defs>
     <radialGradient id="light-unavailable-relief" cx="40%" cy="32%" r="75%">
       <stop offset="0" stop-color="#4A4A47"/>
       <stop offset="0.6" stop-color="#2C2C2A"/>
@@ -137,8 +137,8 @@
     <circle cx="16" cy="16" r="7" fill="url(#light-unavailable-relief)"/>
     <path d="M11.8 20.2 L20.2 11.8" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round"/>
   </g></svg>
-<text x="276" y="232" fill="#5F5E5A">Unavailable</text>
-<svg x="412" y="144" width="64" height="64" viewBox="0 0 32 32" overflow="visible"><defs>
+<text x="276" y="244" fill="#5F5E5A">Unavailable</text>
+<svg x="412" y="156" width="64" height="64" viewBox="0 0 32 32" overflow="visible"><defs>
     <radialGradient id="light-resize-ns-relief" cx="40%" cy="32%" r="75%">
       <stop offset="0" stop-color="#4A4A47"/>
       <stop offset="0.6" stop-color="#2C2C2A"/>
@@ -156,8 +156,8 @@
     <path d="M12.8 22.2 L16 25.4 L19.2 22.2" fill="none" stroke="#FFFFFF" stroke-opacity="0.95" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
     <path d="M12.8 22.2 L16 25.4 L19.2 22.2" fill="none" stroke="#2C2C2A" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
   </g></svg>
-<text x="444" y="232" fill="#5F5E5A">Vertical Resize</text>
-<svg x="580" y="144" width="64" height="64" viewBox="0 0 32 32" overflow="visible"><defs>
+<text x="444" y="244" fill="#5F5E5A">Vertical Resize</text>
+<svg x="580" y="156" width="64" height="64" viewBox="0 0 32 32" overflow="visible"><defs>
     <radialGradient id="light-resize-we-relief" cx="40%" cy="32%" r="75%">
       <stop offset="0" stop-color="#4A4A47"/>
       <stop offset="0.6" stop-color="#2C2C2A"/>
@@ -177,8 +177,8 @@
     <path d="M12.8 22.2 L16 25.4 L19.2 22.2" fill="none" stroke="#2C2C2A" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
     </g>
   </g></svg>
-<text x="612" y="232" fill="#5F5E5A">Horizontal Resize</text>
-<svg x="748" y="144" width="64" height="64" viewBox="0 0 32 32" overflow="visible"><defs>
+<text x="612" y="244" fill="#5F5E5A">Horizontal Resize</text>
+<svg x="748" y="156" width="64" height="64" viewBox="0 0 32 32" overflow="visible"><defs>
     <radialGradient id="light-resize-nwse-relief" cx="40%" cy="32%" r="75%">
       <stop offset="0" stop-color="#4A4A47"/>
       <stop offset="0.6" stop-color="#2C2C2A"/>
@@ -198,8 +198,8 @@
     <path d="M12.8 22.2 L16 25.4 L19.2 22.2" fill="none" stroke="#2C2C2A" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
     </g>
   </g></svg>
-<text x="780" y="232" fill="#5F5E5A">Diagonal Resize 1</text>
-<svg x="916" y="144" width="64" height="64" viewBox="0 0 32 32" overflow="visible"><defs>
+<text x="780" y="244" fill="#5F5E5A">Diagonal Resize 1</text>
+<svg x="916" y="156" width="64" height="64" viewBox="0 0 32 32" overflow="visible"><defs>
     <radialGradient id="light-resize-nesw-relief" cx="40%" cy="32%" r="75%">
       <stop offset="0" stop-color="#4A4A47"/>
       <stop offset="0.6" stop-color="#2C2C2A"/>
@@ -219,8 +219,8 @@
     <path d="M12.8 22.2 L16 25.4 L19.2 22.2" fill="none" stroke="#2C2C2A" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
     </g>
   </g></svg>
-<text x="948" y="232" fill="#5F5E5A">Diagonal Resize 2</text>
-<svg x="76" y="256" width="64" height="64" viewBox="0 0 32 32" overflow="visible"><defs>
+<text x="948" y="244" fill="#5F5E5A">Diagonal Resize 2</text>
+<svg x="76" y="280" width="64" height="64" viewBox="0 0 32 32" overflow="visible"><defs>
     <radialGradient id="light-move-relief" cx="40%" cy="32%" r="75%">
       <stop offset="0" stop-color="#4A4A47"/>
       <stop offset="0.6" stop-color="#2C2C2A"/>
@@ -244,8 +244,8 @@
     <path d="M12.8 22.2 L16 25.4 L19.2 22.2" fill="none" stroke="#2C2C2A" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
     </g>
   </g></svg>
-<text x="108" y="344" fill="#5F5E5A">Move</text>
-<svg x="244" y="256" width="64" height="64" viewBox="0 0 32 32" overflow="visible"><defs>
+<text x="108" y="368" fill="#5F5E5A">Move</text>
+<svg x="244" y="280" width="64" height="64" viewBox="0 0 32 32" overflow="visible"><defs>
     <radialGradient id="light-alternate-relief" cx="40%" cy="32%" r="75%">
       <stop offset="0" stop-color="#4A4A47"/>
       <stop offset="0.6" stop-color="#2C2C2A"/>
@@ -261,8 +261,8 @@
     <path d="M12.5 9 L16 5.5 L19.5 9" fill="none" stroke="#FFFFFF" stroke-opacity="0.95" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
     <path d="M12.5 9 L16 5.5 L19.5 9" fill="none" stroke="#2C2C2A" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
   </g></svg>
-<text x="276" y="344" fill="#5F5E5A">Alternate Select</text>
-<svg x="412" y="256" width="64" height="64" viewBox="0 0 32 32" overflow="visible"><defs>
+<text x="276" y="368" fill="#5F5E5A">Alternate Select</text>
+<svg x="412" y="280" width="64" height="64" viewBox="0 0 32 32" overflow="visible"><defs>
     <radialGradient id="light-link-relief" cx="40%" cy="32%" r="75%">
       <stop offset="0" stop-color="#4A4A47"/>
       <stop offset="0.6" stop-color="#2C2C2A"/>
@@ -278,8 +278,8 @@
     <circle cx="16" cy="16" r="9.4" fill="none" stroke="#FFFFFF" stroke-opacity="0.95" stroke-width="2.8"/>
     <circle cx="16" cy="16" r="9.4" fill="none" stroke="#2C2C2A" stroke-width="1.2"/>
   </g></svg>
-<text x="444" y="344" fill="#5F5E5A">Link Select</text>
-<svg x="580" y="256" width="64" height="64" viewBox="0 0 32 32" overflow="visible"><defs>
+<text x="444" y="368" fill="#5F5E5A">Link Select</text>
+<svg x="580" y="280" width="64" height="64" viewBox="0 0 32 32" overflow="visible"><defs>
     <radialGradient id="light-location-relief" cx="40%" cy="32%" r="75%">
       <stop offset="0" stop-color="#4A4A47"/>
       <stop offset="0.6" stop-color="#2C2C2A"/>
@@ -295,8 +295,8 @@
     <path d="M23 13.4 C21 11.2 20 9.8 20 8.2 A3 3 0 0 1 26 8.2 C26 9.8 25 11.2 23 13.4 Z" fill="#2C2C2A" stroke="#FFFFFF" stroke-opacity="0.95" stroke-width="1.6" stroke-linejoin="round" paint-order="stroke"/>
     <circle cx="23" cy="8.2" r="1" fill="#FFFFFF"/>
   </g></svg>
-<text x="612" y="344" fill="#5F5E5A">Location Select</text>
-<svg x="748" y="256" width="64" height="64" viewBox="0 0 32 32" overflow="visible"><defs>
+<text x="612" y="368" fill="#5F5E5A">Location Select</text>
+<svg x="748" y="280" width="64" height="64" viewBox="0 0 32 32" overflow="visible"><defs>
     <radialGradient id="light-person-relief" cx="40%" cy="32%" r="75%">
       <stop offset="0" stop-color="#4A4A47"/>
       <stop offset="0.6" stop-color="#2C2C2A"/>
@@ -312,9 +312,136 @@
     <path d="M23 9.2 A1.9 1.9 0 1 0 23 5.4 A1.9 1.9 0 1 0 23 9.2 Z" fill="#2C2C2A" stroke="#FFFFFF" stroke-opacity="0.95" stroke-width="1.6" stroke-linejoin="round" paint-order="stroke"/>
     <path d="M19.6 13.4 C19.6 9.6 26.4 9.6 26.4 13.4 Z" fill="#2C2C2A" stroke="#FFFFFF" stroke-opacity="0.95" stroke-width="1.6" stroke-linejoin="round" paint-order="stroke"/>
   </g></svg>
-<text x="780" y="344" fill="#5F5E5A">Person Select</text>
-<rect x="0" y="384" width="1056" height="384" fill="#1A1A19"/>
-<svg x="76" y="416" width="64" height="64" viewBox="0 0 32 32" overflow="visible"><defs>
+<text x="780" y="368" fill="#5F5E5A">Person Select</text>
+<svg x="916" y="280" width="64" height="64" viewBox="0 0 32 32" overflow="visible"><defs>
+    <radialGradient id="light-grab-relief" cx="40%" cy="32%" r="75%">
+      <stop offset="0" stop-color="#4A4A47"/>
+      <stop offset="0.6" stop-color="#2C2C2A"/>
+      <stop offset="1" stop-color="#1A1A19"/>
+    </radialGradient>
+    <filter id="light-grab-ombre" x="-50%" y="-50%" width="200%" height="200%">
+      <feDropShadow dx="0" dy="1" stdDeviation="1.3" flood-color="#000000" flood-opacity="0.35"/>
+    </filter>
+  </defs>
+  <g filter="url(#light-grab-ombre)">
+    <circle cx="16" cy="16" r="6" fill="#FFFFFF" fill-opacity="0.95"/>
+    <circle cx="16" cy="16" r="5" fill="url(#light-grab-relief)"/>
+    <path d="M20.25 8.64 A8.5 8.5 0 1 1 11.75 8.64" fill="none" stroke="#FFFFFF" stroke-opacity="0.95" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M20.25 8.64 A8.5 8.5 0 1 1 11.75 8.64" fill="none" stroke="#2C2C2A" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  </g></svg>
+<text x="948" y="368" fill="#5F5E5A">Grab</text>
+<text x="948" y="384" fill="#8A8880" font-size="10">Linux only</text>
+<svg x="76" y="404" width="64" height="64" viewBox="0 0 32 32" overflow="visible"><defs>
+    <radialGradient id="light-grabbing-relief" cx="40%" cy="32%" r="75%">
+      <stop offset="0" stop-color="#4A4A47"/>
+      <stop offset="0.6" stop-color="#2C2C2A"/>
+      <stop offset="1" stop-color="#1A1A19"/>
+    </radialGradient>
+    <filter id="light-grabbing-ombre" x="-50%" y="-50%" width="200%" height="200%">
+      <feDropShadow dx="0" dy="1" stdDeviation="1.3" flood-color="#000000" flood-opacity="0.35"/>
+    </filter>
+  </defs>
+  <g filter="url(#light-grabbing-ombre)">
+    <circle cx="16" cy="16" r="5" fill="#FFFFFF" fill-opacity="0.95"/>
+    <circle cx="16" cy="16" r="4" fill="url(#light-grabbing-relief)"/>
+    <path d="M16 9.2 A6.8 6.8 0 1 1 15.99 9.2" fill="none" stroke="#FFFFFF" stroke-opacity="0.95" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M16 9.2 A6.8 6.8 0 1 1 15.99 9.2" fill="none" stroke="#2C2C2A" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  </g></svg>
+<text x="108" y="492" fill="#5F5E5A">Grabbing</text>
+<text x="108" y="508" fill="#8A8880" font-size="10">Linux only</text>
+<svg x="244" y="404" width="64" height="64" viewBox="0 0 32 32" overflow="visible"><defs>
+    <radialGradient id="light-zoom-in-relief" cx="40%" cy="32%" r="75%">
+      <stop offset="0" stop-color="#4A4A47"/>
+      <stop offset="0.6" stop-color="#2C2C2A"/>
+      <stop offset="1" stop-color="#1A1A19"/>
+    </radialGradient>
+    <filter id="light-zoom-in-ombre" x="-50%" y="-50%" width="200%" height="200%">
+      <feDropShadow dx="0" dy="1" stdDeviation="1.3" flood-color="#000000" flood-opacity="0.35"/>
+    </filter>
+  </defs>
+  <g filter="url(#light-zoom-in-ombre)">
+    <circle cx="16" cy="16" r="7" fill="#FFFFFF" fill-opacity="0.95"/>
+    <circle cx="16" cy="16" r="6" fill="url(#light-zoom-in-relief)"/>
+    <path d="M20.8 8.4 H25.6 M23.2 6 V10.8" fill="none" stroke="#FFFFFF" stroke-opacity="0.95" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M20.8 8.4 H25.6 M23.2 6 V10.8" fill="none" stroke="#2C2C2A" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  </g></svg>
+<text x="276" y="492" fill="#5F5E5A">Zoom In</text>
+<text x="276" y="508" fill="#8A8880" font-size="10">Linux only</text>
+<svg x="412" y="404" width="64" height="64" viewBox="0 0 32 32" overflow="visible"><defs>
+    <radialGradient id="light-zoom-out-relief" cx="40%" cy="32%" r="75%">
+      <stop offset="0" stop-color="#4A4A47"/>
+      <stop offset="0.6" stop-color="#2C2C2A"/>
+      <stop offset="1" stop-color="#1A1A19"/>
+    </radialGradient>
+    <filter id="light-zoom-out-ombre" x="-50%" y="-50%" width="200%" height="200%">
+      <feDropShadow dx="0" dy="1" stdDeviation="1.3" flood-color="#000000" flood-opacity="0.35"/>
+    </filter>
+  </defs>
+  <g filter="url(#light-zoom-out-ombre)">
+    <circle cx="16" cy="16" r="7" fill="#FFFFFF" fill-opacity="0.95"/>
+    <circle cx="16" cy="16" r="6" fill="url(#light-zoom-out-relief)"/>
+    <path d="M20.8 8.4 H25.6" fill="none" stroke="#FFFFFF" stroke-opacity="0.95" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M20.8 8.4 H25.6" fill="none" stroke="#2C2C2A" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  </g></svg>
+<text x="444" y="492" fill="#5F5E5A">Zoom Out</text>
+<text x="444" y="508" fill="#8A8880" font-size="10">Linux only</text>
+<svg x="580" y="404" width="64" height="64" viewBox="0 0 32 32" overflow="visible"><defs>
+    <radialGradient id="light-copy-relief" cx="40%" cy="32%" r="75%">
+      <stop offset="0" stop-color="#4A4A47"/>
+      <stop offset="0.6" stop-color="#2C2C2A"/>
+      <stop offset="1" stop-color="#1A1A19"/>
+    </radialGradient>
+    <filter id="light-copy-ombre" x="-50%" y="-50%" width="200%" height="200%">
+      <feDropShadow dx="0" dy="1" stdDeviation="1.3" flood-color="#000000" flood-opacity="0.35"/>
+    </filter>
+  </defs>
+  <g filter="url(#light-copy-ombre)">
+    <circle cx="15" cy="15" r="7" fill="#FFFFFF" fill-opacity="0.95"/>
+    <circle cx="15" cy="15" r="6" fill="url(#light-copy-relief)"/>
+    <circle cx="22" cy="22" r="4" fill="#FFFFFF" fill-opacity="0.95"/>
+    <circle cx="22" cy="22" r="3.1" fill="none" stroke="#2C2C2A" stroke-width="1"/>
+    <path d="M20.4 22 H23.6 M22 20.4 V23.6" fill="none" stroke="#2C2C2A" stroke-width="1.3" stroke-linecap="round"/>
+  </g></svg>
+<text x="612" y="492" fill="#5F5E5A">Copy</text>
+<text x="612" y="508" fill="#8A8880" font-size="10">Linux only</text>
+<svg x="748" y="404" width="64" height="64" viewBox="0 0 32 32" overflow="visible"><defs>
+    <radialGradient id="light-alias-relief" cx="40%" cy="32%" r="75%">
+      <stop offset="0" stop-color="#4A4A47"/>
+      <stop offset="0.6" stop-color="#2C2C2A"/>
+      <stop offset="1" stop-color="#1A1A19"/>
+    </radialGradient>
+    <filter id="light-alias-ombre" x="-50%" y="-50%" width="200%" height="200%">
+      <feDropShadow dx="0" dy="1" stdDeviation="1.3" flood-color="#000000" flood-opacity="0.35"/>
+    </filter>
+  </defs>
+  <g filter="url(#light-alias-ombre)">
+    <circle cx="15" cy="15" r="7" fill="#FFFFFF" fill-opacity="0.95"/>
+    <circle cx="15" cy="15" r="6" fill="url(#light-alias-relief)"/>
+    <path d="M17.4 24.2 Q22.8 24.2 23 19.4 M21.1 20.9 L23 18.9 L24.9 20.9" fill="none" stroke="#FFFFFF" stroke-opacity="0.95" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M17.4 24.2 Q22.8 24.2 23 19.4 M21.1 20.9 L23 18.9 L24.9 20.9" fill="none" stroke="#2C2C2A" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+  </g></svg>
+<text x="780" y="492" fill="#5F5E5A">Alias</text>
+<text x="780" y="508" fill="#8A8880" font-size="10">Linux only</text>
+<svg x="916" y="404" width="64" height="64" viewBox="0 0 32 32" overflow="visible"><defs>
+    <radialGradient id="light-context-menu-relief" cx="40%" cy="32%" r="75%">
+      <stop offset="0" stop-color="#4A4A47"/>
+      <stop offset="0.6" stop-color="#2C2C2A"/>
+      <stop offset="1" stop-color="#1A1A19"/>
+    </radialGradient>
+    <filter id="light-context-menu-ombre" x="-50%" y="-50%" width="200%" height="200%">
+      <feDropShadow dx="0" dy="1" stdDeviation="1.3" flood-color="#000000" flood-opacity="0.35"/>
+    </filter>
+  </defs>
+  <g filter="url(#light-context-menu-ombre)">
+    <circle cx="16" cy="16" r="7" fill="#FFFFFF" fill-opacity="0.95"/>
+    <circle cx="16" cy="16" r="6" fill="url(#light-context-menu-relief)"/>
+    <path d="M21.2 7 H25.4 M21.2 9.4 H25.4 M21.2 11.8 H23.8" fill="none" stroke="#FFFFFF" stroke-opacity="0.95" stroke-width="2.9000000000000004" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M21.2 7 H25.4 M21.2 9.4 H25.4 M21.2 11.8 H23.8" fill="none" stroke="#2C2C2A" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+  </g></svg>
+<text x="948" y="492" fill="#5F5E5A">Context Menu</text>
+<text x="948" y="508" fill="#8A8880" font-size="10">Linux only</text>
+<rect x="0" y="544" width="1056" height="544" fill="#1A1A19"/>
+<svg x="76" y="576" width="64" height="64" viewBox="0 0 32 32" overflow="visible"><defs>
     <radialGradient id="dark-normal-relief" cx="40%" cy="32%" r="75%">
       <stop offset="0" stop-color="#4A4A47"/>
       <stop offset="0.6" stop-color="#2C2C2A"/>
@@ -328,8 +455,8 @@
     <circle cx="16" cy="16" r="8" fill="#FFFFFF" fill-opacity="0.95"/>
     <circle cx="16" cy="16" r="7" fill="url(#dark-normal-relief)"/>
   </g></svg>
-<text x="108" y="504" fill="#B4B2A9">Normal Select</text>
-<svg x="244" y="416" width="64" height="64" viewBox="0 0 32 32" overflow="visible"><defs>
+<text x="108" y="664" fill="#B4B2A9">Normal Select</text>
+<svg x="244" y="576" width="64" height="64" viewBox="0 0 32 32" overflow="visible"><defs>
     <radialGradient id="dark-help-relief" cx="40%" cy="32%" r="75%">
       <stop offset="0" stop-color="#4A4A47"/>
       <stop offset="0.6" stop-color="#2C2C2A"/>
@@ -347,8 +474,8 @@
     <circle cx="22.9" cy="13.6" r="1.6" fill="#FFFFFF"/>
     <circle cx="22.9" cy="13.6" r="0.95" fill="#2C2C2A"/>
   </g></svg>
-<text x="276" y="504" fill="#B4B2A9">Help Select</text>
-<svg x="412" y="416" width="64" height="64" viewBox="0 0 32 32" overflow="visible"><defs>
+<text x="276" y="664" fill="#B4B2A9">Help Select</text>
+<svg x="412" y="576" width="64" height="64" viewBox="0 0 32 32" overflow="visible"><defs>
     <radialGradient id="dark-working-relief" cx="40%" cy="32%" r="75%">
       <stop offset="0" stop-color="#4A4A47"/>
       <stop offset="0.6" stop-color="#2C2C2A"/>
@@ -366,8 +493,8 @@
       <circle cx="16" cy="7.2" r="1.5" fill="url(#dark-working-relief)"/>
     </g>
   </g></svg>
-<text x="444" y="504" fill="#B4B2A9">Working in Background</text>
-<svg x="580" y="416" width="64" height="64" viewBox="0 0 32 32" overflow="visible"><defs>
+<text x="444" y="664" fill="#B4B2A9">Working in Background</text>
+<svg x="580" y="576" width="64" height="64" viewBox="0 0 32 32" overflow="visible"><defs>
     <radialGradient id="dark-busy-relief" cx="40%" cy="32%" r="75%">
       <stop offset="0" stop-color="#4A4A47"/>
       <stop offset="0.6" stop-color="#2C2C2A"/>
@@ -386,8 +513,8 @@
     <circle cx="16" cy="16" r="3.5" fill="#FFFFFF" fill-opacity="0.95"/>
     <circle cx="16" cy="16" r="2.5" fill="url(#dark-busy-relief)"/>
   </g></svg>
-<text x="612" y="504" fill="#B4B2A9">Busy</text>
-<svg x="748" y="416" width="64" height="64" viewBox="0 0 32 32" overflow="visible"><defs>
+<text x="612" y="664" fill="#B4B2A9">Busy</text>
+<svg x="748" y="576" width="64" height="64" viewBox="0 0 32 32" overflow="visible"><defs>
     <radialGradient id="dark-precision-relief" cx="40%" cy="32%" r="75%">
       <stop offset="0" stop-color="#4A4A47"/>
       <stop offset="0.6" stop-color="#2C2C2A"/>
@@ -403,8 +530,8 @@
     <path d="M16 6.5 V10.5 M16 21.5 V25.5 M6.5 16 H10.5 M21.5 16 H25.5" fill="none" stroke="#FFFFFF" stroke-opacity="0.95" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
     <path d="M16 6.5 V10.5 M16 21.5 V25.5 M6.5 16 H10.5 M21.5 16 H25.5" fill="none" stroke="#2C2C2A" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
   </g></svg>
-<text x="780" y="504" fill="#B4B2A9">Precision Select</text>
-<svg x="916" y="416" width="64" height="64" viewBox="0 0 32 32" overflow="visible"><defs>
+<text x="780" y="664" fill="#B4B2A9">Precision Select</text>
+<svg x="916" y="576" width="64" height="64" viewBox="0 0 32 32" overflow="visible"><defs>
     <radialGradient id="dark-text-relief" cx="40%" cy="32%" r="75%">
       <stop offset="0" stop-color="#4A4A47"/>
       <stop offset="0.6" stop-color="#2C2C2A"/>
@@ -418,8 +545,8 @@
     <rect x="13.4" y="5.4" width="5.2" height="21.2" rx="2.6" fill="#FFFFFF" fill-opacity="0.95"/>
     <rect x="14.4" y="6.4" width="3.2" height="19.2" rx="1.6" fill="url(#dark-text-relief)"/>
   </g></svg>
-<text x="948" y="504" fill="#B4B2A9">Text Select</text>
-<svg x="76" y="528" width="64" height="64" viewBox="0 0 32 32" overflow="visible"><defs>
+<text x="948" y="664" fill="#B4B2A9">Text Select</text>
+<svg x="76" y="700" width="64" height="64" viewBox="0 0 32 32" overflow="visible"><defs>
     <radialGradient id="dark-handwriting-relief" cx="40%" cy="32%" r="75%">
       <stop offset="0" stop-color="#4A4A47"/>
       <stop offset="0.6" stop-color="#2C2C2A"/>
@@ -434,8 +561,8 @@
     <circle cx="16" cy="16" r="5.5" fill="url(#dark-handwriting-relief)"/>
     <path d="M20.6 13.6 L19.8 15.8 L22 15 L26.4 10.6 L25 9.2 Z" fill="#2C2C2A" stroke="#FFFFFF" stroke-opacity="0.95" stroke-width="1.6" stroke-linejoin="round" paint-order="stroke"/>
   </g></svg>
-<text x="108" y="616" fill="#B4B2A9">Handwriting</text>
-<svg x="244" y="528" width="64" height="64" viewBox="0 0 32 32" overflow="visible"><defs>
+<text x="108" y="788" fill="#B4B2A9">Handwriting</text>
+<svg x="244" y="700" width="64" height="64" viewBox="0 0 32 32" overflow="visible"><defs>
     <radialGradient id="dark-unavailable-relief" cx="40%" cy="32%" r="75%">
       <stop offset="0" stop-color="#4A4A47"/>
       <stop offset="0.6" stop-color="#2C2C2A"/>
@@ -450,8 +577,8 @@
     <circle cx="16" cy="16" r="7" fill="url(#dark-unavailable-relief)"/>
     <path d="M11.8 20.2 L20.2 11.8" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round"/>
   </g></svg>
-<text x="276" y="616" fill="#B4B2A9">Unavailable</text>
-<svg x="412" y="528" width="64" height="64" viewBox="0 0 32 32" overflow="visible"><defs>
+<text x="276" y="788" fill="#B4B2A9">Unavailable</text>
+<svg x="412" y="700" width="64" height="64" viewBox="0 0 32 32" overflow="visible"><defs>
     <radialGradient id="dark-resize-ns-relief" cx="40%" cy="32%" r="75%">
       <stop offset="0" stop-color="#4A4A47"/>
       <stop offset="0.6" stop-color="#2C2C2A"/>
@@ -469,8 +596,8 @@
     <path d="M12.8 22.2 L16 25.4 L19.2 22.2" fill="none" stroke="#FFFFFF" stroke-opacity="0.95" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
     <path d="M12.8 22.2 L16 25.4 L19.2 22.2" fill="none" stroke="#2C2C2A" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
   </g></svg>
-<text x="444" y="616" fill="#B4B2A9">Vertical Resize</text>
-<svg x="580" y="528" width="64" height="64" viewBox="0 0 32 32" overflow="visible"><defs>
+<text x="444" y="788" fill="#B4B2A9">Vertical Resize</text>
+<svg x="580" y="700" width="64" height="64" viewBox="0 0 32 32" overflow="visible"><defs>
     <radialGradient id="dark-resize-we-relief" cx="40%" cy="32%" r="75%">
       <stop offset="0" stop-color="#4A4A47"/>
       <stop offset="0.6" stop-color="#2C2C2A"/>
@@ -490,8 +617,8 @@
     <path d="M12.8 22.2 L16 25.4 L19.2 22.2" fill="none" stroke="#2C2C2A" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
     </g>
   </g></svg>
-<text x="612" y="616" fill="#B4B2A9">Horizontal Resize</text>
-<svg x="748" y="528" width="64" height="64" viewBox="0 0 32 32" overflow="visible"><defs>
+<text x="612" y="788" fill="#B4B2A9">Horizontal Resize</text>
+<svg x="748" y="700" width="64" height="64" viewBox="0 0 32 32" overflow="visible"><defs>
     <radialGradient id="dark-resize-nwse-relief" cx="40%" cy="32%" r="75%">
       <stop offset="0" stop-color="#4A4A47"/>
       <stop offset="0.6" stop-color="#2C2C2A"/>
@@ -511,8 +638,8 @@
     <path d="M12.8 22.2 L16 25.4 L19.2 22.2" fill="none" stroke="#2C2C2A" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
     </g>
   </g></svg>
-<text x="780" y="616" fill="#B4B2A9">Diagonal Resize 1</text>
-<svg x="916" y="528" width="64" height="64" viewBox="0 0 32 32" overflow="visible"><defs>
+<text x="780" y="788" fill="#B4B2A9">Diagonal Resize 1</text>
+<svg x="916" y="700" width="64" height="64" viewBox="0 0 32 32" overflow="visible"><defs>
     <radialGradient id="dark-resize-nesw-relief" cx="40%" cy="32%" r="75%">
       <stop offset="0" stop-color="#4A4A47"/>
       <stop offset="0.6" stop-color="#2C2C2A"/>
@@ -532,8 +659,8 @@
     <path d="M12.8 22.2 L16 25.4 L19.2 22.2" fill="none" stroke="#2C2C2A" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
     </g>
   </g></svg>
-<text x="948" y="616" fill="#B4B2A9">Diagonal Resize 2</text>
-<svg x="76" y="640" width="64" height="64" viewBox="0 0 32 32" overflow="visible"><defs>
+<text x="948" y="788" fill="#B4B2A9">Diagonal Resize 2</text>
+<svg x="76" y="824" width="64" height="64" viewBox="0 0 32 32" overflow="visible"><defs>
     <radialGradient id="dark-move-relief" cx="40%" cy="32%" r="75%">
       <stop offset="0" stop-color="#4A4A47"/>
       <stop offset="0.6" stop-color="#2C2C2A"/>
@@ -557,8 +684,8 @@
     <path d="M12.8 22.2 L16 25.4 L19.2 22.2" fill="none" stroke="#2C2C2A" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
     </g>
   </g></svg>
-<text x="108" y="728" fill="#B4B2A9">Move</text>
-<svg x="244" y="640" width="64" height="64" viewBox="0 0 32 32" overflow="visible"><defs>
+<text x="108" y="912" fill="#B4B2A9">Move</text>
+<svg x="244" y="824" width="64" height="64" viewBox="0 0 32 32" overflow="visible"><defs>
     <radialGradient id="dark-alternate-relief" cx="40%" cy="32%" r="75%">
       <stop offset="0" stop-color="#4A4A47"/>
       <stop offset="0.6" stop-color="#2C2C2A"/>
@@ -574,8 +701,8 @@
     <path d="M12.5 9 L16 5.5 L19.5 9" fill="none" stroke="#FFFFFF" stroke-opacity="0.95" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
     <path d="M12.5 9 L16 5.5 L19.5 9" fill="none" stroke="#2C2C2A" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
   </g></svg>
-<text x="276" y="728" fill="#B4B2A9">Alternate Select</text>
-<svg x="412" y="640" width="64" height="64" viewBox="0 0 32 32" overflow="visible"><defs>
+<text x="276" y="912" fill="#B4B2A9">Alternate Select</text>
+<svg x="412" y="824" width="64" height="64" viewBox="0 0 32 32" overflow="visible"><defs>
     <radialGradient id="dark-link-relief" cx="40%" cy="32%" r="75%">
       <stop offset="0" stop-color="#4A4A47"/>
       <stop offset="0.6" stop-color="#2C2C2A"/>
@@ -591,8 +718,8 @@
     <circle cx="16" cy="16" r="9.4" fill="none" stroke="#FFFFFF" stroke-opacity="0.95" stroke-width="2.8"/>
     <circle cx="16" cy="16" r="9.4" fill="none" stroke="#2C2C2A" stroke-width="1.2"/>
   </g></svg>
-<text x="444" y="728" fill="#B4B2A9">Link Select</text>
-<svg x="580" y="640" width="64" height="64" viewBox="0 0 32 32" overflow="visible"><defs>
+<text x="444" y="912" fill="#B4B2A9">Link Select</text>
+<svg x="580" y="824" width="64" height="64" viewBox="0 0 32 32" overflow="visible"><defs>
     <radialGradient id="dark-location-relief" cx="40%" cy="32%" r="75%">
       <stop offset="0" stop-color="#4A4A47"/>
       <stop offset="0.6" stop-color="#2C2C2A"/>
@@ -608,8 +735,8 @@
     <path d="M23 13.4 C21 11.2 20 9.8 20 8.2 A3 3 0 0 1 26 8.2 C26 9.8 25 11.2 23 13.4 Z" fill="#2C2C2A" stroke="#FFFFFF" stroke-opacity="0.95" stroke-width="1.6" stroke-linejoin="round" paint-order="stroke"/>
     <circle cx="23" cy="8.2" r="1" fill="#FFFFFF"/>
   </g></svg>
-<text x="612" y="728" fill="#B4B2A9">Location Select</text>
-<svg x="748" y="640" width="64" height="64" viewBox="0 0 32 32" overflow="visible"><defs>
+<text x="612" y="912" fill="#B4B2A9">Location Select</text>
+<svg x="748" y="824" width="64" height="64" viewBox="0 0 32 32" overflow="visible"><defs>
     <radialGradient id="dark-person-relief" cx="40%" cy="32%" r="75%">
       <stop offset="0" stop-color="#4A4A47"/>
       <stop offset="0.6" stop-color="#2C2C2A"/>
@@ -625,5 +752,132 @@
     <path d="M23 9.2 A1.9 1.9 0 1 0 23 5.4 A1.9 1.9 0 1 0 23 9.2 Z" fill="#2C2C2A" stroke="#FFFFFF" stroke-opacity="0.95" stroke-width="1.6" stroke-linejoin="round" paint-order="stroke"/>
     <path d="M19.6 13.4 C19.6 9.6 26.4 9.6 26.4 13.4 Z" fill="#2C2C2A" stroke="#FFFFFF" stroke-opacity="0.95" stroke-width="1.6" stroke-linejoin="round" paint-order="stroke"/>
   </g></svg>
-<text x="780" y="728" fill="#B4B2A9">Person Select</text>
+<text x="780" y="912" fill="#B4B2A9">Person Select</text>
+<svg x="916" y="824" width="64" height="64" viewBox="0 0 32 32" overflow="visible"><defs>
+    <radialGradient id="dark-grab-relief" cx="40%" cy="32%" r="75%">
+      <stop offset="0" stop-color="#4A4A47"/>
+      <stop offset="0.6" stop-color="#2C2C2A"/>
+      <stop offset="1" stop-color="#1A1A19"/>
+    </radialGradient>
+    <filter id="dark-grab-ombre" x="-50%" y="-50%" width="200%" height="200%">
+      <feDropShadow dx="0" dy="1" stdDeviation="1.3" flood-color="#000000" flood-opacity="0.35"/>
+    </filter>
+  </defs>
+  <g filter="url(#dark-grab-ombre)">
+    <circle cx="16" cy="16" r="6" fill="#FFFFFF" fill-opacity="0.95"/>
+    <circle cx="16" cy="16" r="5" fill="url(#dark-grab-relief)"/>
+    <path d="M20.25 8.64 A8.5 8.5 0 1 1 11.75 8.64" fill="none" stroke="#FFFFFF" stroke-opacity="0.95" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M20.25 8.64 A8.5 8.5 0 1 1 11.75 8.64" fill="none" stroke="#2C2C2A" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  </g></svg>
+<text x="948" y="912" fill="#B4B2A9">Grab</text>
+<text x="948" y="928" fill="#7C7A73" font-size="10">Linux only</text>
+<svg x="76" y="948" width="64" height="64" viewBox="0 0 32 32" overflow="visible"><defs>
+    <radialGradient id="dark-grabbing-relief" cx="40%" cy="32%" r="75%">
+      <stop offset="0" stop-color="#4A4A47"/>
+      <stop offset="0.6" stop-color="#2C2C2A"/>
+      <stop offset="1" stop-color="#1A1A19"/>
+    </radialGradient>
+    <filter id="dark-grabbing-ombre" x="-50%" y="-50%" width="200%" height="200%">
+      <feDropShadow dx="0" dy="1" stdDeviation="1.3" flood-color="#000000" flood-opacity="0.35"/>
+    </filter>
+  </defs>
+  <g filter="url(#dark-grabbing-ombre)">
+    <circle cx="16" cy="16" r="5" fill="#FFFFFF" fill-opacity="0.95"/>
+    <circle cx="16" cy="16" r="4" fill="url(#dark-grabbing-relief)"/>
+    <path d="M16 9.2 A6.8 6.8 0 1 1 15.99 9.2" fill="none" stroke="#FFFFFF" stroke-opacity="0.95" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M16 9.2 A6.8 6.8 0 1 1 15.99 9.2" fill="none" stroke="#2C2C2A" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  </g></svg>
+<text x="108" y="1036" fill="#B4B2A9">Grabbing</text>
+<text x="108" y="1052" fill="#7C7A73" font-size="10">Linux only</text>
+<svg x="244" y="948" width="64" height="64" viewBox="0 0 32 32" overflow="visible"><defs>
+    <radialGradient id="dark-zoom-in-relief" cx="40%" cy="32%" r="75%">
+      <stop offset="0" stop-color="#4A4A47"/>
+      <stop offset="0.6" stop-color="#2C2C2A"/>
+      <stop offset="1" stop-color="#1A1A19"/>
+    </radialGradient>
+    <filter id="dark-zoom-in-ombre" x="-50%" y="-50%" width="200%" height="200%">
+      <feDropShadow dx="0" dy="1" stdDeviation="1.3" flood-color="#000000" flood-opacity="0.35"/>
+    </filter>
+  </defs>
+  <g filter="url(#dark-zoom-in-ombre)">
+    <circle cx="16" cy="16" r="7" fill="#FFFFFF" fill-opacity="0.95"/>
+    <circle cx="16" cy="16" r="6" fill="url(#dark-zoom-in-relief)"/>
+    <path d="M20.8 8.4 H25.6 M23.2 6 V10.8" fill="none" stroke="#FFFFFF" stroke-opacity="0.95" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M20.8 8.4 H25.6 M23.2 6 V10.8" fill="none" stroke="#2C2C2A" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  </g></svg>
+<text x="276" y="1036" fill="#B4B2A9">Zoom In</text>
+<text x="276" y="1052" fill="#7C7A73" font-size="10">Linux only</text>
+<svg x="412" y="948" width="64" height="64" viewBox="0 0 32 32" overflow="visible"><defs>
+    <radialGradient id="dark-zoom-out-relief" cx="40%" cy="32%" r="75%">
+      <stop offset="0" stop-color="#4A4A47"/>
+      <stop offset="0.6" stop-color="#2C2C2A"/>
+      <stop offset="1" stop-color="#1A1A19"/>
+    </radialGradient>
+    <filter id="dark-zoom-out-ombre" x="-50%" y="-50%" width="200%" height="200%">
+      <feDropShadow dx="0" dy="1" stdDeviation="1.3" flood-color="#000000" flood-opacity="0.35"/>
+    </filter>
+  </defs>
+  <g filter="url(#dark-zoom-out-ombre)">
+    <circle cx="16" cy="16" r="7" fill="#FFFFFF" fill-opacity="0.95"/>
+    <circle cx="16" cy="16" r="6" fill="url(#dark-zoom-out-relief)"/>
+    <path d="M20.8 8.4 H25.6" fill="none" stroke="#FFFFFF" stroke-opacity="0.95" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M20.8 8.4 H25.6" fill="none" stroke="#2C2C2A" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  </g></svg>
+<text x="444" y="1036" fill="#B4B2A9">Zoom Out</text>
+<text x="444" y="1052" fill="#7C7A73" font-size="10">Linux only</text>
+<svg x="580" y="948" width="64" height="64" viewBox="0 0 32 32" overflow="visible"><defs>
+    <radialGradient id="dark-copy-relief" cx="40%" cy="32%" r="75%">
+      <stop offset="0" stop-color="#4A4A47"/>
+      <stop offset="0.6" stop-color="#2C2C2A"/>
+      <stop offset="1" stop-color="#1A1A19"/>
+    </radialGradient>
+    <filter id="dark-copy-ombre" x="-50%" y="-50%" width="200%" height="200%">
+      <feDropShadow dx="0" dy="1" stdDeviation="1.3" flood-color="#000000" flood-opacity="0.35"/>
+    </filter>
+  </defs>
+  <g filter="url(#dark-copy-ombre)">
+    <circle cx="15" cy="15" r="7" fill="#FFFFFF" fill-opacity="0.95"/>
+    <circle cx="15" cy="15" r="6" fill="url(#dark-copy-relief)"/>
+    <circle cx="22" cy="22" r="4" fill="#FFFFFF" fill-opacity="0.95"/>
+    <circle cx="22" cy="22" r="3.1" fill="none" stroke="#2C2C2A" stroke-width="1"/>
+    <path d="M20.4 22 H23.6 M22 20.4 V23.6" fill="none" stroke="#2C2C2A" stroke-width="1.3" stroke-linecap="round"/>
+  </g></svg>
+<text x="612" y="1036" fill="#B4B2A9">Copy</text>
+<text x="612" y="1052" fill="#7C7A73" font-size="10">Linux only</text>
+<svg x="748" y="948" width="64" height="64" viewBox="0 0 32 32" overflow="visible"><defs>
+    <radialGradient id="dark-alias-relief" cx="40%" cy="32%" r="75%">
+      <stop offset="0" stop-color="#4A4A47"/>
+      <stop offset="0.6" stop-color="#2C2C2A"/>
+      <stop offset="1" stop-color="#1A1A19"/>
+    </radialGradient>
+    <filter id="dark-alias-ombre" x="-50%" y="-50%" width="200%" height="200%">
+      <feDropShadow dx="0" dy="1" stdDeviation="1.3" flood-color="#000000" flood-opacity="0.35"/>
+    </filter>
+  </defs>
+  <g filter="url(#dark-alias-ombre)">
+    <circle cx="15" cy="15" r="7" fill="#FFFFFF" fill-opacity="0.95"/>
+    <circle cx="15" cy="15" r="6" fill="url(#dark-alias-relief)"/>
+    <path d="M17.4 24.2 Q22.8 24.2 23 19.4 M21.1 20.9 L23 18.9 L24.9 20.9" fill="none" stroke="#FFFFFF" stroke-opacity="0.95" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M17.4 24.2 Q22.8 24.2 23 19.4 M21.1 20.9 L23 18.9 L24.9 20.9" fill="none" stroke="#2C2C2A" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+  </g></svg>
+<text x="780" y="1036" fill="#B4B2A9">Alias</text>
+<text x="780" y="1052" fill="#7C7A73" font-size="10">Linux only</text>
+<svg x="916" y="948" width="64" height="64" viewBox="0 0 32 32" overflow="visible"><defs>
+    <radialGradient id="dark-context-menu-relief" cx="40%" cy="32%" r="75%">
+      <stop offset="0" stop-color="#4A4A47"/>
+      <stop offset="0.6" stop-color="#2C2C2A"/>
+      <stop offset="1" stop-color="#1A1A19"/>
+    </radialGradient>
+    <filter id="dark-context-menu-ombre" x="-50%" y="-50%" width="200%" height="200%">
+      <feDropShadow dx="0" dy="1" stdDeviation="1.3" flood-color="#000000" flood-opacity="0.35"/>
+    </filter>
+  </defs>
+  <g filter="url(#dark-context-menu-ombre)">
+    <circle cx="16" cy="16" r="7" fill="#FFFFFF" fill-opacity="0.95"/>
+    <circle cx="16" cy="16" r="6" fill="url(#dark-context-menu-relief)"/>
+    <path d="M21.2 7 H25.4 M21.2 9.4 H25.4 M21.2 11.8 H23.8" fill="none" stroke="#FFFFFF" stroke-opacity="0.95" stroke-width="2.9000000000000004" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M21.2 7 H25.4 M21.2 9.4 H25.4 M21.2 11.8 H23.8" fill="none" stroke="#2C2C2A" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+  </g></svg>
+<text x="948" y="1036" fill="#B4B2A9">Context Menu</text>
+<text x="948" y="1052" fill="#7C7A73" font-size="10">Linux only</text>
 </svg>

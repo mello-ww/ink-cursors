@@ -2,15 +2,28 @@ import { test, before } from 'node:test';
 import assert from 'node:assert/strict';
 import { mkdtempSync, rmSync, readFileSync, writeFileSync, cpSync } from 'node:fs';
 import { tmpdir } from 'node:os';
+import { gunzipSync } from 'node:zlib';
 import { join } from 'node:path';
-import { build } from '../build.mjs';
-import { verifyDist } from '../verify.mjs';
+import { build, loadLinuxShapes } from '../build.mjs';
+import { verifyDist, verifyLinux } from '../verify.mjs';
+import { buildLinuxTheme } from '../lib/linux.mjs';
+import { readTar, createTar, gzipStable } from '../lib/tar.mjs';
 
 let clean;
+let linux;
 before(async () => {
   clean = mkdtempSync(join(tmpdir(), 'ink-'));
-  await build(clean, { extras: false });
+  linux = join(mkdtempSync(join(tmpdir(), 'ink-linux-')), 'Ink-linux.tar.gz');
+  await build(clean, { extras: false, linuxOut: linux });
 });
+
+/** Writes a modified copy of the Linux archive and returns its path. */
+function mutateLinux(change) {
+  const entries = readTar(gunzipSync(readFileSync(linux)));
+  const out = join(mkdtempSync(join(tmpdir(), 'ink-linux-mut-')), 'Ink-linux.tar.gz');
+  writeFileSync(out, gzipStable(createTar(change(entries))));
+  return out;
+}
 
 function copy() {
   const dir = mkdtempSync(join(tmpdir(), 'ink-mut-'));
@@ -86,4 +99,33 @@ test('verifyDist reports a missing README.txt', () => {
   rmSync(join(dir, 'README.txt'));
   const errs = verifyDist(dir);
   assert.ok(errs.some((e) => e.includes('README.txt')), errs.join('\n'));
+});
+
+test('build: Linux archive is byte-identical across two builds', () => {
+  assert.deepEqual(buildLinuxTheme(loadLinuxShapes()), readFileSync(linux));
+});
+
+test('verifyLinux accepts a complete build', () => {
+  assert.deepEqual(verifyLinux(linux), []);
+});
+
+test('verifyLinux reports a missing alias', () => {
+  const errs = verifyLinux(mutateLinux((es) => es.filter((e) => e.name !== 'Ink/cursors/left_ptr')));
+  assert.ok(errs.some((e) => e.includes('left_ptr')), errs.join('\n'));
+});
+
+test('verifyLinux reports a wrong hotspot', () => {
+  const errs = verifyLinux(mutateLinux((es) => es.map((e) => {
+    if (e.name !== 'Ink/cursors/default') return e;
+    const data = Buffer.from(e.data);
+    data.writeUInt32LE(0, data.readUInt32LE(16 + 8) + 24); // xhot of the first image
+    return { ...e, data };
+  })));
+  assert.ok(errs.some((e) => e.includes('default') && e.includes('hotspot')), errs.join('\n'));
+});
+
+test('verifyLinux reports an .hlc without meta.hl', () => {
+  const errs = verifyLinux(mutateLinux((es) => es.map((e) =>
+    (e.name === 'Ink/hyprcursors/pointer.hlc' ? { ...e, data: Buffer.from('not a zip') } : e))));
+  assert.ok(errs.some((e) => e.includes('pointer.hlc')), errs.join('\n'));
 });
